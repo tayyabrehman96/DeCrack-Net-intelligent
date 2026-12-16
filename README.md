@@ -6,64 +6,137 @@ This repository holds the training code, the grouped split, the frozen result ta
 
 Developed at DISIM, Università degli Studi dell'Aquila. The comparison target is Ashraf et al., *Construction Materials* 2024, 4, 659–680.
 
-## System
+## Three views
 
-One photograph goes through two networks. The type is the class of the highest YOLO box. The mask is the SegFormer probability at threshold 0.45. Geometry and the maintenance sentence are computed from the mask and that type. Model choice used the grouped validation split only. The test split was scored once.
+The study is three short pictures. The first is the data. The second is training and the validation choice. The third is one survey in the desktop.
+
+**1. Data.** RCD and RDD feed both splits. CRACK500 is an external mask test only.
 
 ```mermaid
-flowchart TB
-  subgraph DATA["1 · Public images, not stored in this repo"]
-    RCD["RCD-IIUM<br/>1,871 typed images<br/>polygon masks"]
-    RDD["RDD2022<br/>2,000 images after the type cap<br/>boxes only"]
-    C500["CRACK500<br/>1,124 official test images<br/>binary masks, no crack type"]
-  end
-
-  subgraph SPLIT["2 · Two splits, two jobs"]
-    V3["Grouped split, seed 776<br/>2,364 source groups<br/>train / val / test by group<br/>this is the fair benchmark"]
-    PROT["Protocol split, seed 42<br/>10,000 augmented rows<br/>1,232 of 1,500 test rows share a train source<br/>reproduces the published setup"]
-  end
-
-  subgraph TRAIN["3 · What was trained"]
-    YOLO["YOLO11-s · 640 px · 100 epochs · seeds 42, 1, 2<br/>start: COCO yolo11s.pt<br/>loss: box + class + DFL"]
-    B2["SegFormer-B2 mask-only · 512 px<br/>start: ImageNet MiT-B2<br/>segmentation loss only"]
-    PA["Phase A baseline · 224 px · lr 3e-4 · 100 epochs<br/>ResNet-50 + FPN + ViT, ResNet-34 class head, U-Net<br/>one averaged box, not a detector"]
-    RN["RetinaNet baseline<br/>ResNet-50-FPN, COCO start, horizontal flip<br/>the detection baseline"]
-  end
-
-  subgraph CHOICE["4 · Validation choice, then one test pass"]
-    TSEL["Crack type on the grouped val set, n=504<br/>YOLO macro F1 81.0 vs SegFormer 78.3<br/>chosen: YOLO11-s"]
-    MSEL["Mask on grouped RCD val, n=209, seeds 42 / 1 / 2<br/>B2 Dice 80.15 vs B3 79.78<br/>chosen: SegFormer-B2 mask-only"]
-  end
-
-  subgraph RUN["5 · One survey"]
-    BOX["Highest YOLO box at confidence 0.001<br/>draw the box only if confidence ≥ 0.25"]
-    MASK["Sigmoid mask, threshold 0.45<br/>resize 512, ImageNet mean and std"]
-    RULE["Width, length, area, PCI, maintenance<br/>1.5 mm/pixel, not a field calibration"]
-    APP["RoadPav desktop<br/>desktop/roadpav_desktop.py"]
-  end
-
-  RCD --> V3
-  RDD --> V3
-  RCD --> PROT
-  RDD --> PROT
-  V3 --> YOLO
-  V3 --> B2
-  V3 --> PA
-  V3 --> RN
-  PROT --> YOLO
-  PROT --> B2
-  YOLO --> TSEL
-  B2 --> TSEL
-  B2 --> MSEL
-  TSEL --> BOX
-  MSEL --> MASK
-  BOX --> RULE
-  MASK --> RULE
-  RULE --> APP
-  C500 --> B2
+flowchart LR
+  RCD[RCD-IIUM · 1,871] --> G[Grouped split · seed 776]
+  RDD[RDD2022 · 2,000] --> G
+  RCD --> P[Protocol split · seed 42]
+  RDD --> P
+  C500[CRACK500 · 1,124] --> EXT[External mask test]
 ```
 
-The shipped weights are the seed-42 pair from the grouped-split choice: `weights/yolo11s_rcd_rdd_seed42.pt` and `weights/segformer_b2_maskonly_seed42.pt`.
+**2. Training.** The grouped split trains four models. Validation picks the pair that ships.
+
+```mermaid
+flowchart LR
+  G[Grouped split] --> YOLO[YOLO11-s]
+  G --> B2[SegFormer-B2]
+  G --> PA[Phase A]
+  G --> RN[RetinaNet]
+  YOLO --> CH[Validation choice]
+  B2 --> CH
+  CH --> SHIP[Seed-42 weights]
+```
+
+On the grouped validation set the type winner is YOLO11-s (macro F1 81.0 versus SegFormer 78.3, n=504). The mask winner is SegFormer-B2 (Dice 80.15 versus B3 79.78, n=209, three seeds).
+
+**3. One survey.** The photograph is not resized before the models. YOLO names the type. SegFormer paints the mask. A rule writes PCI and the maintenance line.
+
+```mermaid
+flowchart LR
+  IMG[Photograph] --> YOLO[YOLO11-s · 640]
+  IMG --> B2[SegFormer-B2 · 512]
+  YOLO --> TYPE[Highest box]
+  B2 --> MASK[Mask · threshold 0.45]
+  TYPE --> RULE[PCI and maintenance]
+  MASK --> RULE
+  RULE --> APP[RoadPav]
+```
+
+The shipped files are `weights/yolo11s_rcd_rdd_seed42.pt` and `weights/segformer_b2_maskonly_seed42.pt`.
+
+## Stack
+
+| Layer | Library | Role in this repo |
+|---|---|---|
+| Language | Python 3.10+ | Training, scoring, and the desktop |
+| Tensors | PyTorch, torchvision | SegFormer, Phase A, image normalize |
+| Detection | Ultralytics 8.4.220 on the training machine | YOLO11-s train and predict |
+| Encoder | Hugging Face Transformers 5.23.0 on the training machine | MiT-B2 / SegFormer |
+| Desktop | Gradio | Upload, survey page, reports |
+| Images | OpenCV, Pillow, NumPy | Masks, boxes, geometry |
+| Tables | the CSV and JSON files in `results/final/` | Frozen scores, no extra dashboard |
+
+`requirements.txt` asks for those packages at the minimum versions that load the weights. The two version numbers above are what the training server actually ran.
+
+## Code you can run
+
+Score one image with the shipped weights. From `desktop/`:
+
+```python
+from PIL import Image
+from journal_engine import JournalEngine
+
+engine = JournalEngine()
+report = engine.predict(Image.open("road.jpg").convert("RGB"))
+
+print(report["classification"]["class"], report["classification"]["confidence_pct"])
+print("coverage %", report["segmentation"]["coverage_pct"])
+print(report["maintenance"]["maintenance_action"])
+for box in report["boxes"]:
+    print(box["class"], round(box["confidence"], 3), box["xyxy"])
+```
+
+The same two calls the engine makes, if you want them without the PCI rule:
+
+From the repository root, the box call on its own:
+
+```python
+from ultralytics import YOLO
+
+yolo = YOLO("weights/yolo11s_rcd_rdd_seed42.pt")
+pred = yolo.predict("road.jpg", imgsz=640, conf=0.001, verbose=False)[0]
+if pred.boxes is None or len(pred.boxes) == 0:
+    print("no box")
+else:
+    best = max(pred.boxes, key=lambda b: float(b.conf[0]))
+    print(int(best.cls[0]), float(best.conf[0]), best.xyxy[0].tolist())
+```
+
+From `code/`, so `model_segformer.py` imports:
+
+```python
+import os
+os.environ["SEGFORMER_CONFIG"] = "../weights/mit_b2_config.json"
+
+import torch
+from model_segformer import SegFormerCrackModel
+
+model = SegFormerCrackModel(num_classes=3, pretrained=False)
+state = torch.load("../weights/segformer_b2_maskonly_seed42.pt", map_location="cpu", weights_only=False)
+model.load_state_dict(state, strict=True)
+model.eval()
+```
+
+Open the survey page:
+
+```bat
+cd desktop
+python roadpav_desktop.py
+```
+
+Train the mask model again, from `code/`, after the images are in `code/data/` and the split lists are the ones in this repo:
+
+```bat
+set SEGFORMER=1
+set SEGFORMER_BACKBONE=nvidia/mit-b2
+set STEP10_MASK_ONLY=1
+set STEP4_MODEL_NAME=segformer_b2_maskonly
+set SEGFORMER_IMAGE_SIZE=512
+set SEGFORMER_BATCH=2
+set SEGFORMER_ACCUM=8
+set SPLIT_MANIFEST_DIR=..\results\split_manifests_grouped_v3
+python train.py --val-only
+python train.py
+```
+
+`--val-only` scores the validation split. `python train.py` trains. `--eval-only` scores a saved checkpoint. YOLO11-s is trained with Ultralytics at 640 px for 100 epochs, not with `train.py`. The full environment for Phase A is in [Restart the study](#restart-the-study).
 
 ## Datasets
 
@@ -185,6 +258,9 @@ Held-out protocol accuracy, n=1,500, seed 42, largest-area label, rows true and 
 | Phase A | 85.1 | 86.0 / 80.9 / 89.2 | [[429, 50, 20], [54, 450, 52], [10, 38, 397]] |
 | SegFormer-B2 | 94.5 | 97.4 / 93.2 / 92.8 | [[486, 10, 3], [25, 518, 13], [4, 28, 413]] |
 
+<details>
+<summary><b>Fair test, grouped split</b> — type, mask, and detection tables</summary>
+
 ### Fair test, grouped split
 
 Crack type, macro F1, n=563. Phase A is seed 42. The other two columns are three seeds.
@@ -225,6 +301,11 @@ Detection, RDD test, n=297, three seeds. F1 uses each seed's validation-chosen c
 
 Per-class detection F1 and per-country tables are in `results/final/final_results.md`.
 
+</details>
+
+<details>
+<summary><b>CRACK500 external test</b> — 1,124 images, seed 42</summary>
+
 ### CRACK500, external, n=1,124, seed 42, pixel tolerance 0
 
 Name overlap with the training images was checked. The verdict is **name match only, no overlap**.
@@ -235,6 +316,8 @@ Name overlap with the training images was checked. The verdict is **name match o
 | SegFormer-B2 trained on CRACK500 only | 0.52 | 70.41 | 74.16 | 74.17 | 0.56 | 74.16 |
 
 The Step 12 ODS, which maximises mean per-image F1 (B2 71.06 at 0.67), is a different number and is stored beside these. Do not swap them.
+
+</details>
 
 ## Run the desktop
 
