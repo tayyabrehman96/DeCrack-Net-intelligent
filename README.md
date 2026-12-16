@@ -10,8 +10,8 @@ Developed at the Department of Information Engineering, Computer Science and Mat
 
 | | |
 |---|---|
-| **Tayyab Rehman** | PhD student and corresponding author. Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila, Via Vetoio, 67100 L'Aquila, Italy. [tayyab.rheman@graduate.univaq.it](mailto:tayyab.rheman@graduate.univaq.it) |
-| **Giovanni De Gasperis** | Faculty. Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila, Via Vetoio, 67100 L'Aquila, Italy. [giovanni.degasperis@univaq.it](mailto:giovanni.degasperis@univaq.it) |
+| **Tayyab Rehman** | Ph.D. researcher and corresponding author. Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila, Via Vetoio, 67100 L'Aquila, Italy. [tayyab.rheman@graduate.univaq.it](mailto:tayyab.rheman@graduate.univaq.it) |
+| **Giovanni De Gasperis** | Professor and advisor. Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila, Via Vetoio, 67100 L'Aquila, Italy. [giovanni.degasperis@univaq.it](mailto:giovanni.degasperis@univaq.it) |
 
 ## On this page
 
