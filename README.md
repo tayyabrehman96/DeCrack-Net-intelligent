@@ -344,8 +344,8 @@ A new machine can repeat the fair benchmark from the public data and the split l
 ### 1. Code and weights
 
 ```bash
-git clone https://github.com/tayyabrehman96/DeCrack-Net-Intelliegnt-.git
-cd DeCrack-Net-Intelliegnt-
+git clone https://github.com/tayyabrehman96/DeCrack-Net-intelligent.git
+cd DeCrack-Net-intelligent
 git lfs install
 git lfs pull
 python -m venv .venv
