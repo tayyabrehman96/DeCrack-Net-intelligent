@@ -1,0 +1,7884 @@
+[
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/united_states_002780.jpg",
+    "group_id": "rdd_2022|united_states_002780",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/china_drone_001078.jpg",
+    "group_id": "rdd_2022|china_drone_001078",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/01524_jpg.rf.849e607b6f872592a1d424819913ac93.jpg",
+    "group_id": "rcd_iium|01524",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_008662.jpg",
+    "group_id": "rdd_2022|japan_008662",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_002467.jpg",
+    "group_id": "rdd_2022|norway_002467",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001344.jpg",
+    "group_id": "rdd_2022|china_drone_001344",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_006305.jpg",
+    "group_id": "rdd_2022|japan_006305",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02959_jpg.rf.abf5373b4f6cb8a44954b3f6c5264402.jpg",
+    "group_id": "rcd_iium|02959",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02959_jpg.rf.d7747b70a0df78c5886c7b5ee09963ad.jpg",
+    "group_id": "rcd_iium|02959",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02959_jpg.rf.f1aacb3ec16f0821b2bef35e2214618c.jpg",
+    "group_id": "rcd_iium|02959",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/china_drone_001991.jpg",
+    "group_id": "rdd_2022|china_drone_001991",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_004510.jpg",
+    "group_id": "rdd_2022|united_states_004510",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00438_jpg.rf.7c1c46947683a27acd7356dda119ebe4.jpg",
+    "group_id": "rcd_iium|00438",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00438_jpg.rf.91034a89de6931a278d40900be174fcc.jpg",
+    "group_id": "rcd_iium|00438",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00438_jpg.rf.9b4ec62a59a7a3ae583b0c48bb5279cd.jpg",
+    "group_id": "rcd_iium|00438",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00476_jpg.rf.8e2ad80d53ade82e31a7bab1e613f4ea.jpg",
+    "group_id": "rcd_iium|00438",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00476_jpg.rf.9ab156f365f32868aa58c6058eb821f7.jpg",
+    "group_id": "rcd_iium|00438",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00476_jpg.rf.fff17dafb55809a95fd72d066343072d.jpg",
+    "group_id": "rcd_iium|00438",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/norway_000775.jpg",
+    "group_id": "rdd_2022|norway_000775",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_001039.jpg",
+    "group_id": "rdd_2022|united_states_001039",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/india_000830.jpg",
+    "group_id": "rdd_2022|india_000830",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_008803.jpg",
+    "group_id": "rdd_2022|japan_008803",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_008313.jpg",
+    "group_id": "rdd_2022|india_008313",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_013054.jpg",
+    "group_id": "rdd_2022|japan_013054",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame415_jpg.rf.16c9e836339eff444c4a06c43f5b0071.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 415
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame415_jpg.rf.7d4e1182db6125a05c0ca441957f0506.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 415
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame415_jpg.rf.cee31cf3c173f93b3b09ae60039b4539.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 415
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame416_jpg.rf.018112332fde67bae08b318fac7d0816.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 416
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame416_jpg.rf.ae63304c1f8900f41d53b8225835c1a7.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 416
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame416_jpg.rf.e86184c21a64cfda8d349d8fbcd4962c.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 416
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame417_jpg.rf.4452e212934fbb8849496f2c8ca4168c.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 417
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame417_jpg.rf.9d0c2916f3f07a7e5f85723e2f2114b3.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 417
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame417_jpg.rf.f0ade64d801bd3195b326f07d89620de.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 417
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame418_jpg.rf.64940865b546f6bfccc842f52dd99621.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 418
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame418_jpg.rf.70caee484f3313ca24e8effff326fdc0.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 418
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame418_jpg.rf.88341679acaff4d1ff5a6f1959426967.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 418
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame419_jpg.rf.704f32140c25f386e28df7dfe65afd81.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 419
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame419_jpg.rf.8d8e862c8cc92e218e34a108bccab971.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 419
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame419_jpg.rf.d916fdd44f39e5257c18485dae9aac8e.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 419
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame420_jpg.rf.39d8029bc9565ebfbca1f54edb9deaed.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 420
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame420_jpg.rf.869d2318e5dc7d9c183e77a5fa0db162.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 420
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame420_jpg.rf.f8d7288576ab3548f16689667d90ff40.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 420
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame421_jpg.rf.3bfc01923e4d4099a5e20afc31dc43c4.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 421
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame421_jpg.rf.4f8f791dab1057097ff47fce6d1d2e66.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 421
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame421_jpg.rf.d50f913f8ea13610004dc3161fada705.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 421
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame422_jpg.rf.72280aa1d77599f5e23c497525ff3f09.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 422
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame422_jpg.rf.c24c7fc29e838fb3857c658697bb5599.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 422
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame422_jpg.rf.ed24ec88320ebbf14ae9b0791d96fb54.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 422
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame423_jpg.rf.2c021d5efba64edbd9bf846996e0a97d.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 423
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame423_jpg.rf.74c5ecce390442490b7cd549cd109326.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 423
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame423_jpg.rf.d927ad4f96f49799d40af1d3e11bd901.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 423
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame430_jpg.rf.46a4c9a6612bc52985daf4d4bfa23e9d.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 430
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame430_jpg.rf.c428a144bcb2a672a0fb66b2c3f96f3e.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 430
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame430_jpg.rf.fce70e4dc45ac476723aa0f900fb69e8.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 430
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame431_jpg.rf.12ac7442cc57a3895fc007b4580be412.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 431
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame431_jpg.rf.e622659b8237b0a7e4a358459b94c8fb.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 431
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame431_jpg.rf.fde186cfa1f41847af7fbd3323773957.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 431
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame438_jpg.rf.2685d2eed95ce33a0e949c948a8afe5a.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 438
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame438_jpg.rf.6ecdd5413fe60ace7ed46bc55cf15eca.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 438
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame438_jpg.rf.7886c1c3ea36a8db61b1cd9df0d9d102.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 438
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame431_jpg.rf.126d873eecce3a968f8bb851bf7c10c2.jpg",
+    "group_id": "rcd_iium|frame|00008",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 431
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_006488.jpg",
+    "group_id": "rdd_2022|india_006488",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_001711.jpg",
+    "group_id": "rdd_2022|china_motorbike_001711",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_009115.jpg",
+    "group_id": "rdd_2022|japan_009115",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_008158.jpg",
+    "group_id": "rdd_2022|japan_008158",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_002312.jpg",
+    "group_id": "rdd_2022|united_states_002312",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_005256.jpg",
+    "group_id": "rdd_2022|japan_005256",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_010314.jpg",
+    "group_id": "rdd_2022|japan_010314",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001546.jpg",
+    "group_id": "rdd_2022|china_drone_001546",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_000085.jpg",
+    "group_id": "rdd_2022|united_states_000085",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/norway_005565.jpg",
+    "group_id": "rdd_2022|norway_005565",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_007135.jpg",
+    "group_id": "rdd_2022|japan_007135",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_007618.jpg",
+    "group_id": "rdd_2022|norway_007618",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_002213.jpg",
+    "group_id": "rdd_2022|norway_002213",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/00241_jpg.rf.daabbf2176c33670f7ff119d97680127.jpg",
+    "group_id": "rcd_iium|00241",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_007083.jpg",
+    "group_id": "rdd_2022|japan_007083",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_001575.jpg",
+    "group_id": "rdd_2022|japan_001575",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_007888.jpg",
+    "group_id": "rdd_2022|norway_007888",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_001256.jpg",
+    "group_id": "rdd_2022|china_motorbike_001256",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001463.jpg",
+    "group_id": "rdd_2022|china_drone_001463",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000487.jpg",
+    "group_id": "rdd_2022|china_motorbike_000487",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/china_drone_000483.jpg",
+    "group_id": "rdd_2022|china_drone_000483",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000755.jpg",
+    "group_id": "rdd_2022|china_motorbike_000755",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_001186.jpg",
+    "group_id": "rdd_2022|china_motorbike_001186",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_005960.jpg",
+    "group_id": "rdd_2022|japan_005960",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_003838.jpg",
+    "group_id": "rdd_2022|united_states_003838",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_000764.jpg",
+    "group_id": "rdd_2022|united_states_000764",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_000421.jpg",
+    "group_id": "rdd_2022|united_states_000421",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_009209.jpg",
+    "group_id": "rdd_2022|japan_009209",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_001682.jpg",
+    "group_id": "rdd_2022|united_states_001682",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_000730.jpg",
+    "group_id": "rdd_2022|india_000730",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_008791.jpg",
+    "group_id": "rdd_2022|japan_008791",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_007611.jpg",
+    "group_id": "rdd_2022|japan_007611",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_004339.jpg",
+    "group_id": "rdd_2022|norway_004339",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001604.jpg",
+    "group_id": "rdd_2022|china_drone_001604",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_003571.jpg",
+    "group_id": "rdd_2022|united_states_003571",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/czech_001934.jpg",
+    "group_id": "rdd_2022|czech_001934",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_007847.jpg",
+    "group_id": "rdd_2022|norway_007847",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_001253.jpg",
+    "group_id": "rdd_2022|china_motorbike_001253",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/china_motorbike_000646.jpg",
+    "group_id": "rdd_2022|china_motorbike_000646",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_002374.jpg",
+    "group_id": "rdd_2022|united_states_002374",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_004619.jpg",
+    "group_id": "rdd_2022|norway_004619",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_004009.jpg",
+    "group_id": "rdd_2022|japan_004009",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_003555.jpg",
+    "group_id": "rdd_2022|united_states_003555",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_012704.jpg",
+    "group_id": "rdd_2022|japan_012704",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_008682.jpg",
+    "group_id": "rdd_2022|india_008682",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_002729.jpg",
+    "group_id": "rdd_2022|india_002729",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_001322.jpg",
+    "group_id": "rdd_2022|china_motorbike_001322",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/china_motorbike_000614.jpg",
+    "group_id": "rdd_2022|china_motorbike_000614",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000967.jpg",
+    "group_id": "rdd_2022|china_motorbike_000967",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_003879.jpg",
+    "group_id": "rdd_2022|united_states_003879",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_002362.jpg",
+    "group_id": "rdd_2022|united_states_002362",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_005983.jpg",
+    "group_id": "rdd_2022|japan_005983",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_001071.jpg",
+    "group_id": "rdd_2022|japan_001071",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_011157.jpg",
+    "group_id": "rdd_2022|japan_011157",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_000223.jpg",
+    "group_id": "rdd_2022|india_000223",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_001575.jpg",
+    "group_id": "rdd_2022|united_states_001575",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_010823.jpg",
+    "group_id": "rdd_2022|japan_010823",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_000437.jpg",
+    "group_id": "rdd_2022|japan_000437",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02459_jpg.rf.37b9d03bd7a55611434264a0ab599c15.jpg",
+    "group_id": "rcd_iium|02459",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02459_jpg.rf.8c4c1e94e7b1c4ccc4dd5c10cd8877a7.jpg",
+    "group_id": "rcd_iium|02459",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02459_jpg.rf.ba68b79596f11bf1256805f0fbbf399e.jpg",
+    "group_id": "rcd_iium|02459",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_001895.jpg",
+    "group_id": "rdd_2022|japan_001895",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_006443.jpg",
+    "group_id": "rdd_2022|japan_006443",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/czech_000646.jpg",
+    "group_id": "rdd_2022|czech_000646",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/china_motorbike_000056.jpg",
+    "group_id": "rdd_2022|china_motorbike_000056",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/norway_006825.jpg",
+    "group_id": "rdd_2022|norway_006825",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_000162.jpg",
+    "group_id": "rdd_2022|china_drone_000162",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_000999.jpg",
+    "group_id": "rdd_2022|united_states_000999",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001524.jpg",
+    "group_id": "rdd_2022|china_drone_001524",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_002926.jpg",
+    "group_id": "rdd_2022|japan_002926",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/norway_006232.jpg",
+    "group_id": "rdd_2022|norway_006232",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/czech_001607.jpg",
+    "group_id": "rdd_2022|czech_001607",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_006648.jpg",
+    "group_id": "rdd_2022|japan_006648",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_003538.jpg",
+    "group_id": "rdd_2022|japan_003538",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/13167_jpg.rf.76be1e7b75bd66c976313a8f25655cda.jpg",
+    "group_id": "rcd_iium|13167",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/13167_jpg.rf.a185dd275dd02d499fb090bd6fdc60c8.jpg",
+    "group_id": "rcd_iium|13167",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/13167_jpg.rf.f9681ed1b4d489c17e1aafc67d923e46.jpg",
+    "group_id": "rcd_iium|13167",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/india_002262.jpg",
+    "group_id": "rdd_2022|india_002262",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_004209.jpg",
+    "group_id": "rdd_2022|united_states_004209",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_007840.jpg",
+    "group_id": "rdd_2022|japan_007840",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_006391.jpg",
+    "group_id": "rdd_2022|japan_006391",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/01598_jpg.rf.103443ff1fe55707c7eb65f684b93dde.jpg",
+    "group_id": "rcd_iium|01598",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_009339.jpg",
+    "group_id": "rdd_2022|japan_009339",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_001897.jpg",
+    "group_id": "rdd_2022|china_motorbike_001897",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01371_jpg.rf.1bf2a1a5dd538cd35161d86b31cec68a.jpg",
+    "group_id": "rcd_iium|01371",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01371_jpg.rf.7d0cd3deb74d8bb17e336e33162a68fa.jpg",
+    "group_id": "rcd_iium|01371",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01371_jpg.rf.82b0fdf19f766ef4f9d65bfa028b4c6a.jpg",
+    "group_id": "rcd_iium|01371",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_001454.jpg",
+    "group_id": "rdd_2022|united_states_001454",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_000821.jpg",
+    "group_id": "rdd_2022|japan_000821",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/00036_jpg.rf.a5399b82da0f660d98ae949102868368.jpg",
+    "group_id": "rcd_iium|00036",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00036_jpg.rf.2102a0a27f94f920aae4e541b2d317a9.jpg",
+    "group_id": "rcd_iium|00036",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00036_jpg.rf.b8e249463254dcda95fb717990d60f27.jpg",
+    "group_id": "rcd_iium|00036",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00036_jpg.rf.e43cda6b77b7f876be7cb326bf1dc3d4.jpg",
+    "group_id": "rcd_iium|00036",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_002838.jpg",
+    "group_id": "rdd_2022|japan_002838",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_004499.jpg",
+    "group_id": "rdd_2022|united_states_004499",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03324_jpg.rf.06539a307e113274491b9a6a1142711e.jpg",
+    "group_id": "rcd_iium|03324",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03324_jpg.rf.443f06ba7dcf5f3be62cc2666edd51f1.jpg",
+    "group_id": "rcd_iium|03324",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03324_jpg.rf.dd0d9602f70b8feb1bdfb292d5d08450.jpg",
+    "group_id": "rcd_iium|03324",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03325_jpg.rf.5016cbb66c1ea4029b33adb514209a3d.jpg",
+    "group_id": "rcd_iium|03324",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03325_jpg.rf.9a5b7f9697d65c276501378b59fdaf76.jpg",
+    "group_id": "rcd_iium|03324",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03325_jpg.rf.e6fe2f29335d0f4298611f71bfaaacf7.jpg",
+    "group_id": "rcd_iium|03324",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_000313.jpg",
+    "group_id": "rdd_2022|japan_000313",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/norway_006394.jpg",
+    "group_id": "rdd_2022|norway_006394",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_000338.jpg",
+    "group_id": "rdd_2022|china_drone_000338",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01569_jpg.rf.0a28c3078c0dde1c0cbd5629942dafbc.jpg",
+    "group_id": "rcd_iium|01569",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01569_jpg.rf.8847c61635564f08ddd23ddb2d8ba31a.jpg",
+    "group_id": "rcd_iium|01569",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01569_jpg.rf.bc70f7584b0c2bd058eda2d99399f8b2.jpg",
+    "group_id": "rcd_iium|01569",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_010317.jpg",
+    "group_id": "rdd_2022|japan_010317",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02960_jpg.rf.2136ba9a12c177d8de2b2df3acf6ea09.jpg",
+    "group_id": "rcd_iium|02960",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02960_jpg.rf.3876412c9528d7759f8082b32c8c7352.jpg",
+    "group_id": "rcd_iium|02960",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02960_jpg.rf.e582b2db3c85fc1eb899e3efb208cbce.jpg",
+    "group_id": "rcd_iium|02960",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_002129.jpg",
+    "group_id": "rdd_2022|india_002129",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_000032.jpg",
+    "group_id": "rdd_2022|japan_000032",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_001994.jpg",
+    "group_id": "rdd_2022|united_states_001994",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/india_009618.jpg",
+    "group_id": "rdd_2022|india_009618",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_000110.jpg",
+    "group_id": "rdd_2022|china_drone_000110",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_004700.jpg",
+    "group_id": "rdd_2022|japan_004700",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_006919.jpg",
+    "group_id": "rdd_2022|japan_006919",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_001662.jpg",
+    "group_id": "rdd_2022|united_states_001662",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000535.jpg",
+    "group_id": "rdd_2022|china_motorbike_000535",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/united_states_003665.jpg",
+    "group_id": "rdd_2022|united_states_003665",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_012946.jpg",
+    "group_id": "rdd_2022|japan_012946",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/india_004376.jpg",
+    "group_id": "rdd_2022|india_004376",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_006816.jpg",
+    "group_id": "rdd_2022|japan_006816",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_010900.jpg",
+    "group_id": "rdd_2022|japan_010900",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_002676.jpg",
+    "group_id": "rdd_2022|norway_002676",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01839_jpg.rf.49245fb21b1e7068efa5a0d483472006.jpg",
+    "group_id": "rcd_iium|01839",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01839_jpg.rf.8969e59628bd0abe7ada43b55b58723f.jpg",
+    "group_id": "rcd_iium|01839",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01839_jpg.rf.9d7b79c1a58902b8cdb7a59988cb083c.jpg",
+    "group_id": "rcd_iium|01839",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_003503.jpg",
+    "group_id": "rdd_2022|japan_003503",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_004741.jpg",
+    "group_id": "rdd_2022|united_states_004741",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/united_states_000338.jpg",
+    "group_id": "rdd_2022|united_states_000338",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_005995.jpg",
+    "group_id": "rdd_2022|norway_005995",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/00428_jpg.rf.9da5369b238a7c6aa6089a4f71b0cab9.jpg",
+    "group_id": "rcd_iium|00428",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00435_jpg.rf.2b665ff8e992e0e81b9cb2d23764577f.jpg",
+    "group_id": "rcd_iium|00428",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00435_jpg.rf.33da60c2838e9d57166e4197b05c00ac.jpg",
+    "group_id": "rcd_iium|00428",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00435_jpg.rf.a5455c7a00a2503b5dfaae7f0a7bd07d.jpg",
+    "group_id": "rcd_iium|00428",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/frame114_jpg.rf.061906b9f68ed8c6511bd93d390ff7dc.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 114
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/frame123_jpg.rf.1085aa7ef6917823b669596c36250146.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 123
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/frame136_jpg.rf.388ff77fbeb9af6ceeeead0a1dbe0392.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 136
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/frame141_jpg.rf.13c91fc49b0a47b4849ce8b1162d0fba.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 141
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame104_jpg.rf.6e1b7ae61f89019ea5129b759bc40c05.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 104
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame104_jpg.rf.9f4cf9094fd7d9a493d482240a37cdfe.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 104
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame104_jpg.rf.a25dc2b40eedc12b29041f03afd6359a.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 104
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame113_jpg.rf.54db891a45f006d018f584188e8ef2f0.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 113
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame113_jpg.rf.9779a7e43815f8e69628cd112deada49.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 113
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame113_jpg.rf.ea15ab2c45d0eba78824f7425b8759ab.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 113
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame115_jpg.rf.0045ba2b203a6f6ff8e15b5230a3b6d4.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 115
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame115_jpg.rf.36be61bcdf404d5ccaa8b8c2754175e0.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 115
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame115_jpg.rf.95654da335edb9a27a2aceaecbf0464a.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 115
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame123_jpg.rf.3cd5f32033e2bc6a21a0f1fd5ee41470.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 123
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame123_jpg.rf.76cd7d7eea80b0beb99f5bfc51b564fb.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 123
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame123_jpg.rf.c62a4cad40947b468e0a78569dd0a65d.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 123
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame137_jpg.rf.d174d2c04976336b41e603f0486a4fdf.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 137
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame137_jpg.rf.d3b5fb56d1ebb6fda092b6b83f4c652f.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 137
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame137_jpg.rf.e7e4c98ceb52f4b7d1d15e1d11e17daf.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 137
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame138_jpg.rf.58f69eaa557e70683688f8961fb53489.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 138
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame138_jpg.rf.d9e76336b25711449475e565a7884879.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 138
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame138_jpg.rf.fa39d311a7343e4dbfc8040f3e3920fa.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 138
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame139_jpg.rf.779a63335ef2daf540f179f375a63fb4.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 139
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame139_jpg.rf.cbbeeecfe0005e4e73f1f4cdb0654db4.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 139
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame139_jpg.rf.de63117e872b4fe8b4ab9f76f0065d42.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 139
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame140_jpg.rf.35f2c3117aecc86d231a60dd63ba6c85.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 140
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame140_jpg.rf.7d5021526f8dd11f719525b21173535a.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 140
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame140_jpg.rf.a7551ddf015d4dd239e8cd1f2d308700.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 140
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame142_jpg.rf.62ee785f41565c08460ec9799c29b179.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 142
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame142_jpg.rf.7c7298c9e7d64f662cdff93ded76b037.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 142
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame142_jpg.rf.b9185a33ef1157e62a83f510dd8e8ceb.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 142
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame143_jpg.rf.1353dd2dd58b8bd0d2f21f477a7dbe8e.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 143
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame143_jpg.rf.2e5582feccb4cdeffb42448fb085cc7b.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 143
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame143_jpg.rf.a42ca2d4e323f8abbc0a6ee34f4c5fcd.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 143
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame144_jpg.rf.09b737425f911dc2277893bd001c2728.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 144
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame144_jpg.rf.5d3ef11165e068a28add2a6c3501fc02.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 144
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame144_jpg.rf.65be263fe0fe987675a66e5acae6b838.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 144
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame122_jpg.rf.99de3c67e6da7addc98833fd318e038a.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 122
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame124_jpg.rf.1d60869263383c9b0f262ad1a76a5065.jpg",
+    "group_id": "rcd_iium|frame|00002",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 124
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/norway_005665.jpg",
+    "group_id": "rdd_2022|norway_005665",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/00639_jpg.rf.30c65f38956d81368caae3555a8c13d7.jpg",
+    "group_id": "rcd_iium|00639",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_002522.jpg",
+    "group_id": "rdd_2022|united_states_002522",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_002496.jpg",
+    "group_id": "rdd_2022|india_002496",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_004028.jpg",
+    "group_id": "rdd_2022|japan_004028",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_002225.jpg",
+    "group_id": "rdd_2022|china_drone_002225",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000608.jpg",
+    "group_id": "rdd_2022|china_motorbike_000608",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_000934.jpg",
+    "group_id": "rdd_2022|united_states_000934",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/00433_jpg.rf.85768d2f490840bebfaedda674f09d7f.jpg",
+    "group_id": "rcd_iium|00433",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/00437_jpg.rf.5ee6258d5833bd2c55ba82f61294368f.jpg",
+    "group_id": "rcd_iium|00433",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/india_003245.jpg",
+    "group_id": "rdd_2022|india_003245",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_009608.jpg",
+    "group_id": "rdd_2022|japan_009608",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/china_drone_001270.jpg",
+    "group_id": "rdd_2022|china_drone_001270",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00635_jpg.rf.19577b2760faf5945d465fb99812d2a7.jpg",
+    "group_id": "rcd_iium|00635",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00635_jpg.rf.53c113f2d5715dcc3a13797e5dc9b668.jpg",
+    "group_id": "rcd_iium|00635",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00635_jpg.rf.8d4fe7c830a0c269808321e334106eba.jpg",
+    "group_id": "rcd_iium|00635",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_001860.jpg",
+    "group_id": "rdd_2022|japan_001860",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/13189_jpg.rf.1be4519b5b0286d93eda4eb0e410172d.jpg",
+    "group_id": "rcd_iium|13189",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/13189_jpg.rf.4f48806d6cbce9897725d19084a22373.jpg",
+    "group_id": "rcd_iium|13189",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/13189_jpg.rf.9dc09c99d33a216f770421f05bd46b2c.jpg",
+    "group_id": "rcd_iium|13189",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00641_jpg.rf.19c105cfa30f66c061e5dee38dac232b.jpg",
+    "group_id": "rcd_iium|00641",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00641_jpg.rf.27ed0467fb418aab48c9ac9144709ff5.jpg",
+    "group_id": "rcd_iium|00641",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00641_jpg.rf.d4c3dca7350474eb504fe4f1236480d7.jpg",
+    "group_id": "rcd_iium|00641",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/china_drone_001671.jpg",
+    "group_id": "rdd_2022|china_drone_001671",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000195.jpg",
+    "group_id": "rdd_2022|china_motorbike_000195",
+    "class": "transverse",
+    "multi_label": [
+      1,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_002142.jpg",
+    "group_id": "rdd_2022|united_states_002142",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_004205.jpg",
+    "group_id": "rdd_2022|japan_004205",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001362.jpg",
+    "group_id": "rdd_2022|china_drone_001362",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/15647_jpg.rf.4bc9656bb5c2ee75825e620f153bcfd0.jpg",
+    "group_id": "rcd_iium|15647",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/india_006228.jpg",
+    "group_id": "rdd_2022|india_006228",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/00330_jpg.rf.940ce79f9ed8d34ec0a7a0ba704e6afb.jpg",
+    "group_id": "rcd_iium|00330",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/norway_004866.jpg",
+    "group_id": "rdd_2022|norway_004866",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001933.jpg",
+    "group_id": "rdd_2022|china_drone_001933",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01585_jpg.rf.b6c43ab8bc0ffe78269f73b9acce3dfa.jpg",
+    "group_id": "rcd_iium|01585",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01585_jpg.rf.c3b1173d140ecf4ce7d53bbbccd27bc3.jpg",
+    "group_id": "rcd_iium|01585",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01585_jpg.rf.fc37e5d02113c637e761228f7c7a4280.jpg",
+    "group_id": "rcd_iium|01585",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_007386.jpg",
+    "group_id": "rdd_2022|norway_007386",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_011341.jpg",
+    "group_id": "rdd_2022|japan_011341",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_000551.jpg",
+    "group_id": "rdd_2022|china_drone_000551",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_007244.jpg",
+    "group_id": "rdd_2022|norway_007244",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_006990.jpg",
+    "group_id": "rdd_2022|japan_006990",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/03652_jpg.rf.fbb2c36e91f15825d038caf97da23aa7.jpg",
+    "group_id": "rcd_iium|03652",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001316.jpg",
+    "group_id": "rdd_2022|china_drone_001316",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_006473.jpg",
+    "group_id": "rdd_2022|japan_006473",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/china_drone_001738.jpg",
+    "group_id": "rdd_2022|china_drone_001738",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001086.jpg",
+    "group_id": "rdd_2022|china_drone_001086",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00242_jpg.rf.bdc537d63153c4a12023c39bf57838f7.jpg",
+    "group_id": "rcd_iium|00242",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00242_jpg.rf.e0ff27ddc5391d612cd3c0f30ff61627.jpg",
+    "group_id": "rcd_iium|00242",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00242_jpg.rf.fa4ff70cdd701ede87028624efc60bac.jpg",
+    "group_id": "rcd_iium|00242",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/norway_006692.jpg",
+    "group_id": "rdd_2022|norway_006692",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02969_jpg.rf.9342e0aaef54aa047944c4c924fe07a7.jpg",
+    "group_id": "rcd_iium|02969",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02969_jpg.rf.a95a6d157d665dd95c4004e4ba099e88.jpg",
+    "group_id": "rcd_iium|02969",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/02969_jpg.rf.f064b030e58d5a551d4f2173f729c90b.jpg",
+    "group_id": "rcd_iium|02969",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_001678.jpg",
+    "group_id": "rdd_2022|united_states_001678",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_008343.jpg",
+    "group_id": "rdd_2022|japan_008343",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_003309.jpg",
+    "group_id": "rdd_2022|united_states_003309",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_002004.jpg",
+    "group_id": "rdd_2022|norway_002004",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/china_motorbike_001853.jpg",
+    "group_id": "rdd_2022|china_motorbike_001853",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_001162.jpg",
+    "group_id": "rdd_2022|china_motorbike_001162",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01600_jpg.rf.365a805558ce9984f79f585b66db69f3.jpg",
+    "group_id": "rcd_iium|01600",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01600_jpg.rf.b458b60f51cd3cd6f80a6cbd58287b12.jpg",
+    "group_id": "rcd_iium|01600",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01600_jpg.rf.b4bdc8eb201aea4300c185edac898bca.jpg",
+    "group_id": "rcd_iium|01600",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_001797.jpg",
+    "group_id": "rdd_2022|united_states_001797",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_001307.jpg",
+    "group_id": "rdd_2022|united_states_001307",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_002709.jpg",
+    "group_id": "rdd_2022|united_states_002709",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/czech_000492.jpg",
+    "group_id": "rdd_2022|czech_000492",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_006995.jpg",
+    "group_id": "rdd_2022|japan_006995",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00475_jpg.rf.4060635ffe88e3e183dea67870ae8fb9.jpg",
+    "group_id": "rcd_iium|00475",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00475_jpg.rf.617aa342e0c3f99ec00c4b432088563e.jpg",
+    "group_id": "rcd_iium|00475",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00475_jpg.rf.c4c551e52f84a898d4fd73e9616a0741.jpg",
+    "group_id": "rcd_iium|00475",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000540.jpg",
+    "group_id": "rdd_2022|china_motorbike_000540",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00037_jpg.rf.079afbd598ae15954c2c6610839b383e.jpg",
+    "group_id": "rcd_iium|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00037_jpg.rf.2615f1c611a3e2f13a3b8445c9c5b19a.jpg",
+    "group_id": "rcd_iium|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00037_jpg.rf.6e560a24c03691813ffc5545709e3259.jpg",
+    "group_id": "rcd_iium|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00037_jpg.rf.8cc0d68d765a6d3203cf77a8cd0bdaff.jpg",
+    "group_id": "rcd_iium|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00037_jpg.rf.b07be986bf5fe0b8611b8be86bbc340b.jpg",
+    "group_id": "rcd_iium|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00037_jpg.rf.f207f7b4d129cd42d97e5b2eaab20f58.jpg",
+    "group_id": "rcd_iium|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4757_jpg.rf.5858e713572db3c3b82a6648fcaa8bc1.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4757
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4757_jpg.rf.6cde40e70f49c625da5075da8724dab7.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4757
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4757_jpg.rf.a1a57eeb0888cda1154f17bd97ffc545.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4757
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4759_jpg.rf.3b47ccdb8aa75836103fa3c62bd230f3.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4759
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4759_jpg.rf.4c60be2c91b071d7e0e3adbab248bc34.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4759
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4759_jpg.rf.a1e85e71b0ce687a170912e1d6b1a59a.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4759
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4760_jpg.rf.2782db6984d9e2888f0e6f425958bc6a.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4760
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4760_jpg.rf.8898230da97d3ab8c4f62b5c258423a0.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4760
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4760_jpg.rf.dd7ddf79ae521469cb31bf0fe093de8f.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4760
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4762_jpg.rf.43023eba1285c18c410c5d6ffa28ede4.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4762
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4762_jpg.rf.81b48d96f61f040841ef1602e8106673.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4762
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4762_jpg.rf.8bf04c68f4702e347a46f294c6b6336c.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4762
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4766_jpg.rf.7655dc8ad6c9654456ff12987406722f.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4766
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4766_jpg.rf.7fcee8cab67460bb5f58e04a0cdaaaca.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4766
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame4766_jpg.rf.f66bc94bdb161f196555e4917ea28211.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4766
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame4758_jpg.rf.39fff85175dbb8ea45e6eaf6bb3bee7c.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4758
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame4761_jpg.rf.660dcc3fcfc7c09bcd606cbcfb868397.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4761
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame4763_jpg.rf.aa3234ed35ef774e29fa9ad132121df6.jpg",
+    "group_id": "rcd_iium|frame|00095",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 4763
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00816_jpg.rf.04ef87d42b63d6fffa9720b3badbaefa.jpg",
+    "group_id": "rcd_iium|00816",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00816_jpg.rf.86612bb8d55a9a50b973cda94dbb6de9.jpg",
+    "group_id": "rcd_iium|00816",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00816_jpg.rf.ac77e505950f38038751e4632a805645.jpg",
+    "group_id": "rcd_iium|00816",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_003181.jpg",
+    "group_id": "rdd_2022|japan_003181",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000942.jpg",
+    "group_id": "rdd_2022|china_motorbike_000942",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_009434.jpg",
+    "group_id": "rdd_2022|india_009434",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame3911_jpg.rf.2bdfcf729da1e523e670797ade623055.jpg",
+    "group_id": "rcd_iium|frame|00078",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 3911
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame3911_jpg.rf.80de026201510ef4c66121dfa288cf5b.jpg",
+    "group_id": "rcd_iium|frame|00078",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 3911
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame3911_jpg.rf.a639effaff90b176f27dd706de08fd13.jpg",
+    "group_id": "rcd_iium|frame|00078",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 3911
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame3933_jpg.rf.0d78df1994165365dcfbedf818bbed96.jpg",
+    "group_id": "rcd_iium|frame|00078",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 3933
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame3933_jpg.rf.1db44c7246d48930a58399d57a88fc1c.jpg",
+    "group_id": "rcd_iium|frame|00078",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 3933
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame3933_jpg.rf.d541d0860caea7dc06687629fbcef04b.jpg",
+    "group_id": "rcd_iium|frame|00078",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 3933
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame3939_jpg.rf.15b0fcfd6b97dac27194b8efba8561f3.jpg",
+    "group_id": "rcd_iium|frame|00078",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 3939
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame3939_jpg.rf.40da148366d6dde0a71a0c601385c65c.jpg",
+    "group_id": "rcd_iium|frame|00078",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 3939
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame3939_jpg.rf.a8812aa3e6e18fe797cdfbc5fe8d348c.jpg",
+    "group_id": "rcd_iium|frame|00078",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 3939
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_007871.jpg",
+    "group_id": "rdd_2022|japan_007871",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_000835.jpg",
+    "group_id": "rdd_2022|japan_000835",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/czech_002964.jpg",
+    "group_id": "rdd_2022|czech_002964",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_001231.jpg",
+    "group_id": "rdd_2022|united_states_001231",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_002615.jpg",
+    "group_id": "rdd_2022|united_states_002615",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_003797.jpg",
+    "group_id": "rdd_2022|united_states_003797",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_000970.jpg",
+    "group_id": "rdd_2022|norway_000970",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01571_jpg.rf.01fe36822347b9a18150d0e56264db7a.jpg",
+    "group_id": "rcd_iium|01571",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01571_jpg.rf.82070fdb488852be9697251445b4c07d.jpg",
+    "group_id": "rcd_iium|01571",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01571_jpg.rf.be0e7ae12187cafc04694091f431c80f.jpg",
+    "group_id": "rcd_iium|01571",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_000244.jpg",
+    "group_id": "rdd_2022|united_states_000244",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_002181.jpg",
+    "group_id": "rdd_2022|united_states_002181",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00546_jpg.rf.98da1f7361180668dd91f9d5e7a8322a.jpg",
+    "group_id": "rcd_iium|00546",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00546_jpg.rf.a7525310ec70762b35ab38cbb20717fc.jpg",
+    "group_id": "rcd_iium|00546",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00546_jpg.rf.b2e31b3ee14fdf44924c8327c1df8c4f.jpg",
+    "group_id": "rcd_iium|00546",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/01333_jpg.rf.9baf7015a4c8dba853355c091dcc6b35.jpg",
+    "group_id": "rcd_iium|01333",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01227_jpg.rf.195e78ca8f57737e7502358cd157f31a.jpg",
+    "group_id": "rcd_iium|01333",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01227_jpg.rf.303ce9b25a10ac22f33639b93737cb84.jpg",
+    "group_id": "rcd_iium|01333",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01227_jpg.rf.db3bf267255d332cbce3874d518213b5.jpg",
+    "group_id": "rcd_iium|01333",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_002047.jpg",
+    "group_id": "rdd_2022|norway_002047",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_012392.jpg",
+    "group_id": "rdd_2022|japan_012392",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_001234.jpg",
+    "group_id": "rdd_2022|norway_001234",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_005314.jpg",
+    "group_id": "rdd_2022|india_005314",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_004245.jpg",
+    "group_id": "rdd_2022|united_states_004245",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_010764.jpg",
+    "group_id": "rdd_2022|japan_010764",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_000372.jpg",
+    "group_id": "rdd_2022|china_drone_000372",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_009159.jpg",
+    "group_id": "rdd_2022|india_009159",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_000197.jpg",
+    "group_id": "rdd_2022|japan_000197",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000369.jpg",
+    "group_id": "rdd_2022|china_motorbike_000369",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_004639.jpg",
+    "group_id": "rdd_2022|united_states_004639",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_007780.jpg",
+    "group_id": "rdd_2022|norway_007780",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_010227.jpg",
+    "group_id": "rdd_2022|japan_010227",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/09475_jpg.rf.9bbb5e3908331b31548e90c976821391.jpg",
+    "group_id": "rcd_iium|09475",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/09475_jpg.rf.b51f08c5e11d144cf31aad19d4696350.jpg",
+    "group_id": "rcd_iium|09475",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/09475_jpg.rf.f84ff749f229799876181d4cb3e9912a.jpg",
+    "group_id": "rcd_iium|09475",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_002192.jpg",
+    "group_id": "rdd_2022|japan_002192",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_002514.jpg",
+    "group_id": "rdd_2022|japan_002514",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_000205.jpg",
+    "group_id": "rdd_2022|china_drone_000205",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_001621.jpg",
+    "group_id": "rdd_2022|china_motorbike_001621",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_010546.jpg",
+    "group_id": "rdd_2022|japan_010546",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03036_jpg.rf.2d8327c2532ac5ac494d3554ad8ca634.jpg",
+    "group_id": "rcd_iium|03036",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03036_jpg.rf.9556fe76efce64925af262c998b1bdff.jpg",
+    "group_id": "rcd_iium|03036",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03036_jpg.rf.e785f57e161bcb5cfd731894daac1d31.jpg",
+    "group_id": "rcd_iium|03036",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_006461.jpg",
+    "group_id": "rdd_2022|japan_006461",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_009283.jpg",
+    "group_id": "rdd_2022|japan_009283",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_010352.jpg",
+    "group_id": "rdd_2022|japan_010352",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000585.jpg",
+    "group_id": "rdd_2022|china_motorbike_000585",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_000023.jpg",
+    "group_id": "rdd_2022|united_states_000023",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/norway_001049.jpg",
+    "group_id": "rdd_2022|norway_001049",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_010341.jpg",
+    "group_id": "rdd_2022|japan_010341",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/frame1825_jpg.rf.1193c33003a2619a918b1274cca4cdc6.jpg",
+    "group_id": "rcd_iium|frame|00036",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1825
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/frame1826_jpg.rf.8b04c79ad2d47d35c62e9606d72a8cb3.jpg",
+    "group_id": "rcd_iium|frame|00036",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1826
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_005301.jpg",
+    "group_id": "rdd_2022|japan_005301",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_003337.jpg",
+    "group_id": "rdd_2022|norway_003337",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_007965.jpg",
+    "group_id": "rdd_2022|norway_007965",
+    "class": "transverse",
+    "multi_label": [
+      1,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03861_jpg.rf.926dac2178f4cb0111e29d058d433c2a.jpg",
+    "group_id": "rcd_iium|03861",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03861_jpg.rf.98721795e48eac38be6c334f613b7390.jpg",
+    "group_id": "rcd_iium|03861",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/03861_jpg.rf.ee8d3116ae3882394d3f63e1aa3fe1b6.jpg",
+    "group_id": "rcd_iium|03861",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_003082.jpg",
+    "group_id": "rdd_2022|japan_003082",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/czech_002041.jpg",
+    "group_id": "rdd_2022|czech_002041",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_012754.jpg",
+    "group_id": "rdd_2022|japan_012754",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_004819.jpg",
+    "group_id": "rdd_2022|japan_004819",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_005010.jpg",
+    "group_id": "rdd_2022|japan_005010",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_005890.jpg",
+    "group_id": "rdd_2022|india_005890",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_009758.jpg",
+    "group_id": "rdd_2022|japan_009758",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_004155.jpg",
+    "group_id": "rdd_2022|japan_004155",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/00315_jpg.rf.9ad2f0b9195babd1ed6f166c272812e6.jpg",
+    "group_id": "rcd_iium|00315",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/czech_000341.jpg",
+    "group_id": "rdd_2022|czech_000341",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_004816.jpg",
+    "group_id": "rdd_2022|japan_004816",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/india_009737.jpg",
+    "group_id": "rdd_2022|india_009737",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/norway_004455.jpg",
+    "group_id": "rdd_2022|norway_004455",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_001970.jpg",
+    "group_id": "rdd_2022|india_001970",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00642_jpg.rf.b0ea501e36cd0fa72d506b9a3d86e3bf.jpg",
+    "group_id": "rcd_iium|00642",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00642_jpg.rf.c885513fae2b45fa3fa0bc1952047239.jpg",
+    "group_id": "rcd_iium|00642",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00642_jpg.rf.e3932132300d551ec32fd05f5d1ddd72.jpg",
+    "group_id": "rcd_iium|00642",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_005176.jpg",
+    "group_id": "rdd_2022|japan_005176",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_002100.jpg",
+    "group_id": "rdd_2022|japan_002100",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/china_drone_001285.jpg",
+    "group_id": "rdd_2022|china_drone_001285",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/03864_jpg.rf.3164f362693c888e35599ba84cb2eb49.jpg",
+    "group_id": "rcd_iium|03864",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/india_000323.jpg",
+    "group_id": "rdd_2022|india_000323",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01376_jpg.rf.244ddb995e520799c1973d474cb27769.jpg",
+    "group_id": "rcd_iium|01376",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01376_jpg.rf.291883402d7a130c26d028bf082a9a45.jpg",
+    "group_id": "rcd_iium|01376",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01376_jpg.rf.fd3ec1b4fca3ac829c0b88250014a7ba.jpg",
+    "group_id": "rcd_iium|01376",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/united_states_000371.jpg",
+    "group_id": "rdd_2022|united_states_000371",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/czech_002397.jpg",
+    "group_id": "rdd_2022|czech_002397",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_002215.jpg",
+    "group_id": "rdd_2022|china_drone_002215",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_001800.jpg",
+    "group_id": "rdd_2022|united_states_001800",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_001978.jpg",
+    "group_id": "rdd_2022|united_states_001978",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/czech_003580.jpg",
+    "group_id": "rdd_2022|czech_003580",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_004203.jpg",
+    "group_id": "rdd_2022|japan_004203",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/00038_jpg.rf.6f3d06ab17edad40c99fd89755ea35cb.jpg",
+    "group_id": "rcd_iium|00038",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/00038_jpg.rf.071521625d14c044f38ec1b0f632729e.jpg",
+    "group_id": "rcd_iium|00038",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_002822.jpg",
+    "group_id": "rdd_2022|norway_002822",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00640_jpg.rf.9fbd2c5c6f2f7d9472493adaad77c149.jpg",
+    "group_id": "rcd_iium|00640",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00640_jpg.rf.d1d3258e089a5d6bcf7efaecc25a8f34.jpg",
+    "group_id": "rcd_iium|00640",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00640_jpg.rf.e56eb81ff0c23333545fed80867f626d.jpg",
+    "group_id": "rcd_iium|00640",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/frame1857_jpg.rf.a5d0f7144cf093b0906df7aceaf51191.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1857
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1850_jpg.rf.3918fe0b4ccadf50527173cb7178ad74.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1850
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1850_jpg.rf.85b5d9b1a5a83f944911b4e757e1dc37.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1850
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1850_jpg.rf.cbfc0b04a2b3194348a4260e5177533a.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1850
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1854_jpg.rf.1f7139b99aa0bee6ce46d7fb3ba97b2c.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1854
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1854_jpg.rf.c0f60581dffa8169576d4fb7ee3f530f.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1854
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1854_jpg.rf.c1a9725503e4846bee0931cde94ad746.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1854
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1855_jpg.rf.17328b931a059ce39bdf0774530ede37.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1855
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1855_jpg.rf.17ba992f4da5ce25679b201fbb4c5299.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1855
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1855_jpg.rf.3d298b3e0311d80f497c08d53c58bb0c.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1855
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1865_jpg.rf.2b7952f69209dfd4925d1ba1e4683da8.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1865
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1865_jpg.rf.af7ddd4841ed7c7537382e82fe1235de.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1865
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1865_jpg.rf.c79fca5714188ab5a0db39df6bb1702a.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1865
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1866_jpg.rf.69633081bf196466e0799f17624fd37e.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1866
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1866_jpg.rf.8759995a69df72f85de94ce358355b4d.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1866
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1866_jpg.rf.ad0c61957e11919aa8bdbd518b2e13f4.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1866
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1867_jpg.rf.1503c8e69467943982bd1b6b7936d232.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1867
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1867_jpg.rf.528cbdacb4ec9f41f7329fd88ece527a.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1867
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1867_jpg.rf.66931fc1976ccb33fe4dd38dfaa66f1b.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1867
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1895_jpg.rf.1a94eb88384c0891a46860e8e65cba36.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1895
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1895_jpg.rf.32dbb2ead13d6d7da7441c46315e494a.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1895
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1895_jpg.rf.cb5bef964f6102215ea0677bd757dc6a.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1895
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1896_jpg.rf.44aef2c40ce665e58ecbb9dd0e488f77.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1896
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1896_jpg.rf.bd24bdad8b6efc9ffae14577fdbe935e.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1896
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/frame1896_jpg.rf.c7c8f9676a5de202d469d74c4b11b8fa.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1896
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame1851_jpg.rf.ed2cf370cd5a462526d1222de8456c9c.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1851
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame1852_jpg.rf.1f3f52f8753a62d5689e568d365ce842.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1852
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame1853_jpg.rf.314ddf071d022cd00517f70bcc88b9ab.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1853
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame1856_jpg.rf.07ff674c9054c4b659d4f6003a10d1d7.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1856
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame1894_jpg.rf.174fc02dcfbb7d5c0e92941f468ed04a.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1894
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/frame1897_jpg.rf.d3dee88f6711aeb0958866f2e95a0e16.jpg",
+    "group_id": "rcd_iium|frame|00037",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": 1897
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_002134.jpg",
+    "group_id": "rdd_2022|united_states_002134",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000428.jpg",
+    "group_id": "rdd_2022|china_motorbike_000428",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001792.jpg",
+    "group_id": "rdd_2022|china_drone_001792",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_005328.jpg",
+    "group_id": "rdd_2022|japan_005328",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_006698.jpg",
+    "group_id": "rdd_2022|india_006698",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/00243_jpg.rf.6ffe2fce9b6e95ab0a3d89cb0d04392d.jpg",
+    "group_id": "rcd_iium|00243",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001735.jpg",
+    "group_id": "rdd_2022|china_drone_001735",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_007933.jpg",
+    "group_id": "rdd_2022|japan_007933",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00853_jpg.rf.240dcb1c54921f4c3b8757cfa0f949e5.jpg",
+    "group_id": "rcd_iium|00853",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00853_jpg.rf.59a435c0e989e80b5d25ef45d3409ac6.jpg",
+    "group_id": "rcd_iium|00853",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/00853_jpg.rf.6c44f76752dc21ec6e88d2fa93622e90.jpg",
+    "group_id": "rcd_iium|00853",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/czech_002660.jpg",
+    "group_id": "rdd_2022|czech_002660",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_005411.jpg",
+    "group_id": "rdd_2022|japan_005411",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01372_jpg.rf.5e118a1a600fc380caae90e8bbb52373.jpg",
+    "group_id": "rcd_iium|01372",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01372_jpg.rf.79627975fa5fbf53108d6a98736e9207.jpg",
+    "group_id": "rcd_iium|01372",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01372_jpg.rf.af76235fae1ea8f4400070fe9de88443.jpg",
+    "group_id": "rcd_iium|01372",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_001258.jpg",
+    "group_id": "rdd_2022|china_drone_001258",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_010374.jpg",
+    "group_id": "rdd_2022|japan_010374",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/united_states_003821.jpg",
+    "group_id": "rdd_2022|united_states_003821",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000723.jpg",
+    "group_id": "rdd_2022|china_motorbike_000723",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_000271.jpg",
+    "group_id": "rdd_2022|united_states_000271",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_000392.jpg",
+    "group_id": "rdd_2022|china_drone_000392",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/norway_004562.jpg",
+    "group_id": "rdd_2022|norway_004562",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/india_009389.jpg",
+    "group_id": "rdd_2022|india_009389",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/13188_jpg.rf.02e92c73d9eafad3690f6a2fa75d4c42.jpg",
+    "group_id": "rcd_iium|13188",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/13188_jpg.rf.8399ece93855f505a7e0ec8b3b646544.jpg",
+    "group_id": "rcd_iium|13188",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/13188_jpg.rf.b66ee01a86d3a4167f4bca10aaf5d49f.jpg",
+    "group_id": "rcd_iium|13188",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_003195.jpg",
+    "group_id": "rdd_2022|united_states_003195",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000760.jpg",
+    "group_id": "rdd_2022|china_motorbike_000760",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_001323.jpg",
+    "group_id": "rdd_2022|norway_001323",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_001985.jpg",
+    "group_id": "rdd_2022|united_states_001985",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_008153.jpg",
+    "group_id": "rdd_2022|india_008153",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_001582.jpg",
+    "group_id": "rdd_2022|japan_001582",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_004143.jpg",
+    "group_id": "rdd_2022|japan_004143",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_011255.jpg",
+    "group_id": "rdd_2022|japan_011255",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_008998.jpg",
+    "group_id": "rdd_2022|india_008998",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_001910.jpg",
+    "group_id": "rdd_2022|japan_001910",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/india_009807.jpg",
+    "group_id": "rdd_2022|india_009807",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_000517.jpg",
+    "group_id": "rdd_2022|japan_000517",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_004628.jpg",
+    "group_id": "rdd_2022|japan_004628",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_006594.jpg",
+    "group_id": "rdd_2022|india_006594",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_003963.jpg",
+    "group_id": "rdd_2022|united_states_003963",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/china_drone_001065.jpg",
+    "group_id": "rdd_2022|china_drone_001065",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_005900.jpg",
+    "group_id": "rdd_2022|india_005900",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_000320.jpg",
+    "group_id": "rdd_2022|india_000320",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_001431.jpg",
+    "group_id": "rdd_2022|japan_001431",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_004278.jpg",
+    "group_id": "rdd_2022|united_states_004278",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_004450.jpg",
+    "group_id": "rdd_2022|japan_004450",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_009709.jpg",
+    "group_id": "rdd_2022|japan_009709",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_004419.jpg",
+    "group_id": "rdd_2022|india_004419",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_012813.jpg",
+    "group_id": "rdd_2022|japan_012813",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/united_states_003948.jpg",
+    "group_id": "rdd_2022|united_states_003948",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_008921.jpg",
+    "group_id": "rdd_2022|japan_008921",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000761.jpg",
+    "group_id": "rdd_2022|china_motorbike_000761",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_005381.jpg",
+    "group_id": "rdd_2022|japan_005381",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/test/images/03319_jpg.rf.43d5604763283bd8fb91ff755aa2fc0b.jpg",
+    "group_id": "rcd_iium|03319",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_006675.jpg",
+    "group_id": "rdd_2022|india_006675",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_007052.jpg",
+    "group_id": "rdd_2022|japan_007052",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_009700.jpg",
+    "group_id": "rdd_2022|japan_009700",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_000382.jpg",
+    "group_id": "rdd_2022|india_000382",
+    "class": "longitudinal",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01629_jpg.rf.67d829c234bf6793b42646555e5db1eb.jpg",
+    "group_id": "rcd_iium|01629",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01629_jpg.rf.e9a905237b0882d43600948a9c56b90c.jpg",
+    "group_id": "rcd_iium|01629",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/train/images/01629_jpg.rf.fb17ff719748f77cea051112aa4b7331.jpg",
+    "group_id": "rcd_iium|01629",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_000301.jpg",
+    "group_id": "rdd_2022|china_motorbike_000301",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_002737.jpg",
+    "group_id": "rdd_2022|india_002737",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rcd_iium/rcd-iium/valid/images/03173_jpg.rf.965138af3610b7ff288535387ccb876e.jpg",
+    "group_id": "rcd_iium|03173",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rcd_iium",
+    "country": null,
+    "seg_supervised": true,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/china_drone_000631.jpg",
+    "group_id": "rdd_2022|china_drone_000631",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/japan_004884.jpg",
+    "group_id": "rdd_2022|japan_004884",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/test/images/united_states_004045.jpg",
+    "group_id": "rdd_2022|united_states_004045",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_004772.jpg",
+    "group_id": "rdd_2022|norway_004772",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_004112.jpg",
+    "group_id": "rdd_2022|united_states_004112",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_007953.jpg",
+    "group_id": "rdd_2022|japan_007953",
+    "class": "transverse",
+    "multi_label": [
+      1,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_000719.jpg",
+    "group_id": "rdd_2022|norway_000719",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/china_motorbike_000013.jpg",
+    "group_id": "rdd_2022|china_motorbike_000013",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_000659.jpg",
+    "group_id": "rdd_2022|india_000659",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/japan_005970.jpg",
+    "group_id": "rdd_2022|japan_005970",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_008323.jpg",
+    "group_id": "rdd_2022|japan_008323",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/china_drone_001905.jpg",
+    "group_id": "rdd_2022|china_drone_001905",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_001505.jpg",
+    "group_id": "rdd_2022|norway_001505",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_001296.jpg",
+    "group_id": "rdd_2022|japan_001296",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_motorbike_001959.jpg",
+    "group_id": "rdd_2022|china_motorbike_001959",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_motorbike",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_000329.jpg",
+    "group_id": "rdd_2022|japan_000329",
+    "class": "alligator",
+    "multi_label": [
+      1,
+      0,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/united_states_004188.jpg",
+    "group_id": "rdd_2022|united_states_004188",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "united_states",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_002503.jpg",
+    "group_id": "rdd_2022|india_002503",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/china_drone_000599.jpg",
+    "group_id": "rdd_2022|china_drone_000599",
+    "class": "transverse",
+    "multi_label": [
+      0,
+      0,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "china_drone",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/val/images/czech_000567.jpg",
+    "group_id": "rdd_2022|czech_000567",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "czech",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/india_002184.jpg",
+    "group_id": "rdd_2022|india_002184",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "india",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/norway_001497.jpg",
+    "group_id": "rdd_2022|norway_001497",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      1
+    ],
+    "dataset": "rdd_2022",
+    "country": "norway",
+    "seg_supervised": false,
+    "frame_number": null
+  },
+  {
+    "source_id": "rdd_2022/rdd_split/train/images/japan_002201.jpg",
+    "group_id": "rdd_2022|japan_002201",
+    "class": "longitudinal",
+    "multi_label": [
+      0,
+      1,
+      0
+    ],
+    "dataset": "rdd_2022",
+    "country": "japan",
+    "seg_supervised": false,
+    "frame_number": null
+  }
+]

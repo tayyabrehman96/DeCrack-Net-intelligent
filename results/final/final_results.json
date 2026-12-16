@@ -1,0 +1,1634 @@
+{
+  "fair_split": {
+    "name": "split_manifests_grouped_v3",
+    "seed": 776
+  },
+  "protocol_split": {
+    "name": "split_manifests_mdpi_protocol",
+    "seed": 42,
+    "leakage": {
+      "test_rows": 1500,
+      "test_rows_sharing_train_source": 1232,
+      "test_sources": 1211,
+      "test_sources_also_in_train": 979,
+      "train_sources": 3056
+    }
+  },
+  "crack_type": {
+    "base_method": "Phase A",
+    "ours": "YOLO pipeline",
+    "starting_weights": {
+      "Phase A": "ImageNet ResNet-50",
+      "SegFormer-B2": "ImageNet MiT-B2",
+      "YOLO11-s": "COCO-pretrained detector yolo11s.pt"
+    },
+    "phase_a_macro_f1": 61.56465621668904,
+    "segformer_macro_f1": {
+      "mean": 77.68020439746866,
+      "std": 1.432319531646142,
+      "values": [
+        77.38650555766844,
+        79.23660870610493,
+        76.4174989286326
+      ]
+    },
+    "yolo_pipeline_macro_f1": {
+      "mean": 80.86553603603132,
+      "std": 1.0259733709105803
+    },
+    "per_dataset_segformer": {
+      "all": {
+        "mean": 77.68020439746866,
+        "std": 1.432319531646142,
+        "values": [
+          77.38650555766844,
+          79.23660870610493,
+          76.4174989286326
+        ]
+      },
+      "rcd_iium": {
+        "mean": 85.13094973728208,
+        "std": 1.8332672661070306,
+        "values": [
+          86.02723606050688,
+          86.34364130226943,
+          83.02197184906993
+        ]
+      },
+      "rdd_2022": {
+        "mean": 70.87882418787551,
+        "std": 1.7368180867196286,
+        "values": [
+          69.59889374039504,
+          72.85590219802,
+          70.18167662521148
+        ]
+      }
+    },
+    "per_class_segformer": {
+      "alligator": {
+        "mean": 86.24136621065979,
+        "std": 1.296648183666517,
+        "values": [
+          87.63557483731019,
+          86.01694915254238,
+          85.07157464212679
+        ]
+      },
+      "longitudinal": {
+        "mean": 81.26400462576346,
+        "std": 1.7164074366378612,
+        "values": [
+          82.37704918032787,
+          82.12765957446808,
+          79.28730512249443
+        ]
+      },
+      "transverse": {
+        "mean": 65.53524235598273,
+        "std": 3.7505529958336337,
+        "values": [
+          62.14689265536724,
+          69.56521739130434,
+          64.8936170212766
+        ]
+      }
+    },
+    "per_dataset_yolo": {
+      "all": {
+        "mean": 80.86553603603132,
+        "std": 1.0259733709105803,
+        "values": [
+          80.04297324160832,
+          80.53846508189494,
+          82.01516978459065
+        ]
+      },
+      "rcd_iium": {
+        "mean": 92.48436889232441,
+        "std": 0.365790322823973,
+        "values": [
+          92.80680595743735,
+          92.08687019861875,
+          92.55943052091709
+        ]
+      },
+      "rdd_2022": {
+        "mean": 72.67942057476468,
+        "std": 1.7876143513444116,
+        "values": [
+          70.98496652508305,
+          72.50577337901282,
+          74.54752182019814
+        ]
+      }
+    },
+    "per_class_yolo": {
+      "alligator": {
+        "mean": 86.05104663283755,
+        "std": 0.2613410897627696,
+        "values": [
+          85.84070796460178,
+          85.96881959910914,
+          86.34361233480176
+        ]
+      },
+      "longitudinal": {
+        "mean": 83.24550773321367,
+        "std": 1.0995811855965558,
+        "values": [
+          83.56997971602435,
+          82.02020202020202,
+          84.14634146341463
+        ]
+      },
+      "transverse": {
+        "mean": 73.30005374204269,
+        "std": 2.435115641722859,
+        "values": [
+          70.71823204419888,
+          73.62637362637363,
+          75.55555555555556
+        ]
+      }
+    },
+    "yolo_minus_phase_a": {
+      "difference": 19.300879819342278,
+      "interval_low": 12.857666813311656,
+      "interval_high": 25.796211453358374,
+      "draws": 1000,
+      "bootstrap_seed": 42,
+      "n_images": 563,
+      "n_groups": 351
+    },
+    "yolo_minus_segformer": {
+      "difference": 3.1853316385626584,
+      "interval_low": -0.09599950350512784,
+      "interval_high": 7.135615171052007,
+      "draws": 1000,
+      "bootstrap_seed": 42,
+      "n_images": 563,
+      "n_groups": 351
+    }
+  },
+  "mask": {
+    "base_method": "Phase A",
+    "ours": "SegFormer-B2",
+    "phase_a_dice_per_image": 64.2128484962406,
+    "phase_a_dice_pooled": 73.82815722717325,
+    "phase_a_iou_per_image": 51.58198632349404,
+    "phase_a_iou_pooled": 58.51397237662713,
+    "segformer_dice_per_image": {
+      "mean": 73.60169611528822,
+      "std": 0.6893598736652702,
+      "values": [
+        73.3581545112782,
+        74.37976917293233,
+        73.06716466165413
+      ]
+    },
+    "segformer_dice_pooled": {
+      "mean": 82.53363978841541,
+      "std": 0.7839315483645185,
+      "values": [
+        82.77335522157159,
+        83.16972588975717,
+        81.65783825391746
+      ]
+    },
+    "segformer_iou_per_image": {
+      "mean": 61.43335937496314,
+      "std": 0.9253020183836159,
+      "values": [
+        61.269144320873515,
+        62.42977477533758,
+        60.60115902867832
+      ]
+    },
+    "segformer_iou_pooled": {
+      "mean": 70.26655274334722,
+      "std": 1.1331703587929076,
+      "values": [
+        70.6096769877041,
+        71.18850531094103,
+        69.0014759313965
+      ]
+    },
+    "difference_per_image_dice": {
+      "metric": "RCD per-image Dice percentage points, SegFormer-B2 mean of seeds 42/1/2 minus Phase A",
+      "n_images": 266,
+      "n_groups": 54,
+      "draws": 1000,
+      "bootstrap_seed": 42,
+      "difference": 9.388847619047617,
+      "interval_low": 5.80709371457329,
+      "interval_high": 13.959820281487618
+    },
+    "definitions": {
+      "per_image": "mean over RCD real-mask images of that image's own Dice or IoU",
+      "pooled": "one score from the summed intersection and summed pixel counts of those images"
+    },
+    "n_real_masks": 266
+  },
+  "detection": {
+    "base_method": "RetinaNet COCO horizontal flip",
+    "ours": "YOLO11-s RDD",
+    "starting_weights": {
+      "yolo11s": "COCO-pretrained detector yolo11s.pt",
+      "retinanet": "COCO detector, classification head replaced"
+    },
+    "summary": {
+      "yolo_f1_chosen": {
+        "mean": 46.07325347483353,
+        "std": 0.4909385775659241,
+        "values": [
+          46.636085626911324,
+          45.73322286661143,
+          45.85045193097781
+        ]
+      },
+      "retina_f1_chosen": {
+        "mean": 42.341082761712805,
+        "std": 0.48611362721655643,
+        "values": [
+          42.352941176470594,
+          41.84914841849148,
+          42.821158690176325
+        ]
+      },
+      "yolo_f1_0_5": {
+        "mean": 36.06555684604465,
+        "std": 0.6562525707861974,
+        "values": [
+          35.30778164924506,
+          36.44444444444444,
+          36.44444444444444
+        ]
+      },
+      "retina_f1_0_5": {
+        "mean": 40.488828066909015,
+        "std": 3.1096015158074715,
+        "values": [
+          36.96098562628337,
+          41.67364016736402,
+          42.83185840707965
+        ]
+      },
+      "yolo_map50": {
+        "mean": 40.97789697563231,
+        "std": 1.3068709572007944,
+        "values": [
+          42.45637367051526,
+          39.976949446481626,
+          40.500367809900034
+        ]
+      },
+      "retina_map50": {
+        "mean": 34.385156033912914,
+        "std": 0.5094145876236466,
+        "values": [
+          34.268760476549915,
+          34.94269565717925,
+          33.944011968009576
+        ]
+      },
+      "paired_bootstrap": {
+        "diff_f1_chosen": {
+          "difference": 3.732170713120721,
+          "low": 0.947903372599367,
+          "high": 6.438525589149999,
+          "excludes_zero": true
+        },
+        "diff_f1_0_5": {
+          "difference": -4.423271220864365,
+          "low": -7.3492083975006235,
+          "high": -1.4677040958307879,
+          "excludes_zero": true
+        },
+        "diff_map50": {
+          "difference": 6.592740941719394,
+          "low": 3.3047001485253333,
+          "high": 10.009019167716577,
+          "excludes_zero": true
+        }
+      },
+      "n": 297
+    }
+  },
+  "protocol": {
+    "published_table_12": {
+      "precision": 94.8,
+      "recall": 94.2,
+      "f1": 94.5,
+      "dice": 94.7,
+      "iou": 92.3
+    },
+    "phase_a": {
+      "type": {
+        "n": 1500,
+        "macro_precision": 85.10318862931183,
+        "macro_recall": 85.37355961080137,
+        "macro_f1": 85.20991435323579,
+        "per_class_f1": {
+          "alligator": 86.49193548387096,
+          "longitudinal": 82.26691042047533,
+          "transverse": 86.87089715536105
+        }
+      },
+      "mask": {
+        "n": 688,
+        "dice_per_image": 64.98066875,
+        "iou_per_image": 51.7510929282632,
+        "precision_per_image": 69.32502334251862,
+        "recall_per_image": 70.27584074094179,
+        "dice_pooled": 69.85570349208807,
+        "iou_pooled": 53.67557808254878,
+        "precision_pooled": 80.12646958022735,
+        "recall_pooled": 61.91882815309228
+      }
+    },
+    "segformer": {
+      "type": {
+        "n": 1500,
+        "macro_precision": 94.60159864504351,
+        "macro_recall": 94.45641532303418,
+        "macro_f1": 94.51048831496594,
+        "per_class_f1": {
+          "alligator": 95.85798816568047,
+          "longitudinal": 93.16546762589928,
+          "transverse": 94.50800915331807
+        }
+      },
+      "mask": {
+        "n": 688,
+        "dice_per_image": 83.07364578488372,
+        "iou_per_image": 72.97277063668058,
+        "precision_per_image": 81.67568027770831,
+        "recall_per_image": 86.42656557606627,
+        "dice_pooled": 89.56913027422539,
+        "iou_pooled": 81.10877918162399,
+        "precision_pooled": 88.89030899066123,
+        "recall_pooled": 90.25839913886989
+      }
+    },
+    "yolo": {
+      "seed": 42,
+      "split_seed": 42,
+      "starting_weights": "COCO-pretrained detector yolo11s.pt",
+      "rule": "class of the highest-confidence box; SegFormer-B2 of seed 42 if there is no box",
+      "fallback_rows": 0,
+      "type": {
+        "all": {
+          "n": 1500,
+          "macro_precision": 92.30647856913001,
+          "macro_recall": 91.78033619579308,
+          "macro_f1": 91.98660434427924,
+          "per_class_f1": {
+            "alligator": 94.12955465587044,
+            "longitudinal": 91.19442022667829,
+            "transverse": 90.63583815028902
+          }
+        },
+        "per_dataset": {
+          "rcd_iium": {
+            "n": 688,
+            "macro_precision": 98.02289752211783,
+            "macro_recall": 97.95678847425809,
+            "macro_f1": 97.9865564375947,
+            "per_class_f1": {
+              "alligator": 97.85831960461286,
+              "longitudinal": 98.046875,
+              "transverse": 98.0544747081712
+            }
+          },
+          "rdd_2022": {
+            "n": 812,
+            "macro_precision": 87.53904809505131,
+            "macro_recall": 86.94712616658875,
+            "macro_f1": 87.11942257217848,
+            "per_class_f1": {
+              "alligator": 88.18897637795276,
+              "longitudinal": 85.66929133858268,
+              "transverse": 87.5
+            }
+          }
+        }
+      },
+      "detection_confidence": 0.35,
+      "detection_validation_f1": 86.3905325443787,
+      "detection_test_at_chosen": {
+        "n": 812,
+        "precision": 89.51663527934714,
+        "recall": 83.68544600938968,
+        "f1": 86.50288140734,
+        "map50": 88.19308409288992,
+        "map50_95": 66.11463655415191
+      },
+      "detection_test_at_0_5": {
+        "n": 812,
+        "precision": 92.93957909029193,
+        "recall": 80.34037558685446,
+        "f1": 86.18193264085615,
+        "map50": 88.19308409288992,
+        "map50_95": 66.11463655415191
+      }
+    },
+    "v3_phase_a_f1": 61.56465621668904,
+    "v3_phase_a_dice": 64.2128484962406,
+    "v3_phase_a_iou": 51.58198632349404,
+    "v3_segformer_f1": {
+      "mean": 77.68020439746866,
+      "std": 1.432319531646142,
+      "values": [
+        77.38650555766844,
+        79.23660870610493,
+        76.4174989286326
+      ]
+    },
+    "v3_segformer_dice": {
+      "mean": 73.60169611528822,
+      "std": 0.6893598736652702,
+      "values": [
+        73.3581545112782,
+        74.37976917293233,
+        73.06716466165413
+      ]
+    },
+    "full_pool_phase_a": {
+      "model": "phase_a",
+      "seed": 42,
+      "single_seed": true,
+      "checkpoint": "/home/trhman/RoadPav/journal_fresh/results/step5c_mdpi_protocol/phase_a_seed42/models/phase_a_v3_best.pt",
+      "best_epoch": 98,
+      "threshold": 0.7,
+      "label": "new largest-area label",
+      "old_label_note": "old first-box label",
+      "rows_10000": {
+        "new_label": {
+          "n": 10000,
+          "macro_precision": 88.0648815902303,
+          "macro_recall": 88.17824074074073,
+          "macro_f1": 88.11025488856407,
+          "per_class_f1": {
+            "alligator": 88.23161189358373,
+            "longitudinal": 85.51743532058492,
+            "transverse": 90.58171745152355
+          },
+          "confusion_matrix": [
+            [
+              2819,
+              276,
+              105
+            ],
+            [
+              309,
+              3041,
+              250
+            ],
+            [
+              62,
+              195,
+              2943
+            ]
+          ],
+          "confusion_order": [
+            "alligator",
+            "longitudinal",
+            "transverse"
+          ]
+        },
+        "old_label_note": {
+          "n": 10000,
+          "macro_precision": 80.2783095437497,
+          "macro_recall": 81.7295508401071,
+          "macro_f1": 80.64804559784281,
+          "per_class_f1": {
+            "alligator": 81.43473928927266,
+            "longitudinal": 77.39334027055152,
+            "transverse": 83.11605723370428
+          },
+          "confusion_matrix": [
+            [
+              2452,
+              256,
+              124
+            ],
+            [
+              641,
+              2975,
+              560
+            ],
+            [
+              97,
+              281,
+              2614
+            ]
+          ],
+          "confusion_order": [
+            "alligator",
+            "longitudinal",
+            "transverse"
+          ]
+        },
+        "rcd_real_mask": {
+          "n": 4465,
+          "dice_per_image": 64.43347673012319,
+          "iou_per_image": 51.45946228298699,
+          "dice_pooled": 69.50763915941583,
+          "iou_pooled": 53.26567678879667,
+          "definitions": {
+            "per_image": "mean over RCD real-mask images of that image's own Dice or IoU",
+            "pooled": "one score from the summed intersection and summed pixel counts of those images"
+          }
+        }
+      },
+      "train_7000": {
+        "new_label": {
+          "n": 7000,
+          "macro_precision": 89.18614967965915,
+          "macro_recall": 89.27683626260779,
+          "macro_f1": 89.22023619045851,
+          "per_class_f1": {
+            "alligator": 89.37122398746922,
+            "longitudinal": 86.53846153846155,
+            "transverse": 91.75102304544475
+          },
+          "confusion_matrix": [
+            [
+              1997,
+              177,
+              60
+            ],
+            [
+              198,
+              2115,
+              164
+            ],
+            [
+              40,
+              119,
+              2130
+            ]
+          ],
+          "confusion_order": [
+            "alligator",
+            "longitudinal",
+            "transverse"
+          ]
+        },
+        "old_label_note": {
+          "n": 7000,
+          "macro_precision": 80.81123006729767,
+          "macro_recall": 82.2334664120949,
+          "macro_f1": 81.1408274603356,
+          "per_class_f1": {
+            "alligator": 82.3250296559905,
+            "longitudinal": 77.39622641509433,
+            "transverse": 83.70122630992196
+          },
+          "confusion_matrix": [
+            [
+              1735,
+              171,
+              74
+            ],
+            [
+              435,
+              2051,
+              403
+            ],
+            [
+              65,
+              189,
+              1877
+            ]
+          ],
+          "confusion_order": [
+            "alligator",
+            "longitudinal",
+            "transverse"
+          ]
+        },
+        "rcd_real_mask": {
+          "n": 3091,
+          "dice_per_image": 64.54898298285345,
+          "iou_per_image": 51.663309915159935,
+          "dice_pooled": 69.66638147808328,
+          "iou_pooled": 53.45234964558917,
+          "definitions": {
+            "per_image": "mean over RCD real-mask images of that image's own Dice or IoU",
+            "pooled": "one score from the summed intersection and summed pixel counts of those images"
+          }
+        }
+      }
+    },
+    "full_pool_segformer": {
+      "model": "segformer",
+      "seed": 42,
+      "single_seed": true,
+      "checkpoint": "/home/trhman/RoadPav/journal_fresh/results/step5c_mdpi_protocol/segformer_b2_seed42/models/segformer_b2_mask_cls_best.pt",
+      "best_epoch": 38,
+      "threshold": 0.49999999999999994,
+      "label": "new largest-area label",
+      "old_label_note": "old first-box label",
+      "rows_10000": {
+        "new_label": {
+          "n": 10000,
+          "macro_precision": 96.3253178853206,
+          "macro_recall": 96.33217592592592,
+          "macro_f1": 96.32138728729628,
+          "per_class_f1": {
+            "alligator": 97.42005252587673,
+            "longitudinal": 95.41029207232266,
+            "transverse": 96.13381726368945
+          },
+          "confusion_matrix": [
+            [
+              3153,
+              41,
+              6
+            ],
+            [
+              85,
+              3430,
+              85
+            ],
+            [
+              35,
+              119,
+              3046
+            ]
+          ],
+          "confusion_order": [
+            "alligator",
+            "longitudinal",
+            "transverse"
+          ]
+        },
+        "old_label_note": {
+          "n": 10000,
+          "macro_precision": 86.19944460097062,
+          "macro_recall": 87.593131004062,
+          "macro_f1": 86.56469215237567,
+          "per_class_f1": {
+            "alligator": 88.41932841932842,
+            "longitudinal": 84.21323718774144,
+            "transverse": 87.06151085005712
+          },
+          "confusion_matrix": [
+            [
+              2699,
+              86,
+              47
+            ],
+            [
+              484,
+              3270,
+              422
+            ],
+            [
+              90,
+              234,
+              2668
+            ]
+          ],
+          "confusion_order": [
+            "alligator",
+            "longitudinal",
+            "transverse"
+          ]
+        },
+        "rcd_real_mask": {
+          "n": 4465,
+          "dice_per_image": 82.92683357222845,
+          "iou_per_image": 72.86639897595211,
+          "dice_pooled": 89.7642935216173,
+          "iou_pooled": 81.42941737232859,
+          "definitions": {
+            "per_image": "mean over RCD real-mask images of that image's own Dice or IoU",
+            "pooled": "one score from the summed intersection and summed pixel counts of those images"
+          }
+        }
+      },
+      "train_7000": {
+        "new_label": {
+          "n": 7000,
+          "macro_precision": 96.9798076491901,
+          "macro_recall": 96.99603822268118,
+          "macro_f1": 96.98257819183182,
+          "per_class_f1": {
+            "alligator": 98.18181818181819,
+            "longitudinal": 96.20355411954766,
+            "transverse": 96.56236227412958
+          },
+          "confusion_matrix": [
+            [
+              2214,
+              20,
+              0
+            ],
+            [
+              37,
+              2382,
+              58
+            ],
+            [
+              25,
+              73,
+              2191
+            ]
+          ],
+          "confusion_order": [
+            "alligator",
+            "longitudinal",
+            "transverse"
+          ]
+        },
+        "old_label_note": {
+          "n": 7000,
+          "macro_precision": 86.52636549201866,
+          "macro_recall": 87.88135916205314,
+          "macro_f1": 86.86979987893794,
+          "per_class_f1": {
+            "alligator": 89.19172932330827,
+            "longitudinal": 84.3400447427293,
+            "transverse": 87.07762557077625
+          },
+          "confusion_matrix": [
+            [
+              1898,
+              53,
+              29
+            ],
+            [
+              314,
+              2262,
+              313
+            ],
+            [
+              64,
+              160,
+              1907
+            ]
+          ],
+          "confusion_order": [
+            "alligator",
+            "longitudinal",
+            "transverse"
+          ]
+        },
+        "rcd_real_mask": {
+          "n": 3091,
+          "dice_per_image": 83.09260329990293,
+          "iou_per_image": 73.09717843987548,
+          "dice_pooled": 89.93007642612423,
+          "iou_pooled": 81.70267908450555,
+          "definitions": {
+            "per_image": "mean over RCD real-mask images of that image's own Dice or IoU",
+            "pooled": "one score from the summed intersection and summed pixel counts of those images"
+          }
+        }
+      }
+    },
+    "old_label_note": "The main F1 uses the new largest-area label. The old first-box label is recorded beside it."
+  },
+  "notes": [
+    "The Phase A pooled-box head regresses one averaged box; not a RetinaNet.",
+    "The 150-epoch Phase A check selected epoch 112. Validation composite 65.51 against 64.54 for 100 epochs, a gain of 0.97, so the 100-epoch checkpoint stays. It was not scored on the test set.",
+    "Step 4 kept no variant. Plain SegFormer-B2 stays.",
+    "RetinaNet note rows are the ImageNet 30-epoch run, the ImageNet 100-epoch SGD and Adam runs, and the COCO 30-epoch run. The base-method detector is the COCO horizontal-flip run.",
+    "Ground-truth crops carry class information through box shape; the ceiling is an upper bound. Validation RDD macro F1 80.94 was not scored on the test set."
+  ],
+  "protocol_added": {
+    "published_table_12_detection": {
+      "source": "base paper Table 12",
+      "precision": 94.3,
+      "recall": 95.1,
+      "f1": 94.4,
+      "detection_iou": 93.2
+    },
+    "yolo_rdd_detection": {
+      "model": "YOLO",
+      "dataset": "RDD protocol test rows",
+      "n": 812,
+      "confidence": 0.35,
+      "precision": 89.51663527934714,
+      "recall": 83.68544600938968,
+      "f1": 86.50288140734,
+      "map50": 88.19308409288992,
+      "map50_95": 66.11463655415191
+    },
+    "published_mask_note": "Table 12 reports one Dice and one IoU. Those stay in the per-image columns. The paper does not report a pooled pair.",
+    "data_version": {
+      "rcd_iium": "local Roboflow export, 1,877 files, vs 2,210 in the base paper",
+      "rdd": "RDD2022 capped to 2,000 after type filtering, vs RDD2020 in the base paper",
+      "crack500": "training only, official train and val, official test excluded, capped to the RCD real-mask training count"
+    }
+  },
+  "crack_type_added": {
+    "dataset": "v3 test",
+    "n": 563,
+    "label": "new largest-area label",
+    "phase_a_seeds": 1,
+    "segformer_minus_phase_a": {
+      "label": "both ImageNet",
+      "comparison": "SegFormer-B2 minus Phase A",
+      "metric": "test macro F1, new largest-area label",
+      "split": "split_manifests_grouped_v3",
+      "split_seed": 776,
+      "n_images": 563,
+      "n_groups": 351,
+      "seeds": {
+        "SegFormer-B2": [
+          42,
+          1,
+          2
+        ],
+        "Phase A": 42
+      },
+      "pairing": "one group draw applied to seeds 42, 1, and 2; the draw statistic is the mean of the three SegFormer macro F1 values minus the Phase A macro F1",
+      "draws": 1000,
+      "bootstrap_seed": 42,
+      "difference": 16.115548180779612,
+      "interval_low": 8.596309970126875,
+      "interval_high": 23.263435228492693,
+      "starting_weights": {
+        "Phase A": "ImageNet ResNet-50",
+        "SegFormer-B2": "ImageNet MiT-B2"
+      },
+      "source": [
+        "step3_grouped_baselines/phase_a_lr0003_warmup5_seed42/results/predictions.csv",
+        "step3_grouped_baselines/segformer_b2_seed42/results/predictions.csv",
+        "step3_grouped_baselines/segformer_b2_seed1/results/predictions.csv",
+        "step3_grouped_baselines/segformer_b2_seed2/results/predictions.csv"
+      ]
+    },
+    "yolo_minus_segformer": {
+      "difference": 3.1853316385626584,
+      "interval_low": -0.09599950350512784,
+      "interval_high": 7.135615171052007,
+      "draws": 1000,
+      "bootstrap_seed": 42,
+      "n_images": 563,
+      "n_groups": 351
+    },
+    "validation_rule": {
+      "source": "step5d/type_choice.json",
+      "rule": "our type model is the one with the higher mean validation macro F1 over seeds 42, 1, and 2",
+      "chosen": "yolo_pipeline",
+      "validation_only": true,
+      "test_scored": false,
+      "n": 504,
+      "yolo_pipeline": {
+        "values": [
+          80.09589323942822,
+          81.04474888263923,
+          81.96874160463977
+        ],
+        "mean": 81.03646124223575,
+        "std": 0.9364516877588985
+      },
+      "segformer_b2": {
+        "values": [
+          78.4388791885139,
+          77.76713452877803,
+          78.82484740697932
+        ],
+        "mean": 78.34362037475707,
+        "std": 0.5352521035708117
+      }
+    },
+    "mcnemar": {
+      "42": {
+        "vs_phase_a": {
+          "comparison": "pipeline seed 42 versus Phase A",
+          "n": 563,
+          "pipeline_only_correct": 132,
+          "other_only_correct": 42,
+          "both_correct": 332,
+          "both_wrong": 57,
+          "statistic_continuity_corrected": 45.52298850574713,
+          "p_value": 1.5085781503104978e-11
+        },
+        "vs_segformer": {
+          "comparison": "pipeline seed 42 versus SegFormer-B2 seed 42",
+          "n": 563,
+          "pipeline_only_correct": 48,
+          "other_only_correct": 42,
+          "both_correct": 416,
+          "both_wrong": 57,
+          "statistic_continuity_corrected": 0.2777777777777778,
+          "p_value": 0.5981614526835282
+        }
+      },
+      "1": {
+        "vs_phase_a": {
+          "comparison": "pipeline seed 1 versus Phase A",
+          "n": 563,
+          "pipeline_only_correct": 134,
+          "other_only_correct": 45,
+          "both_correct": 329,
+          "both_wrong": 55,
+          "statistic_continuity_corrected": 43.262569832402235,
+          "p_value": 4.7865287731477843e-11
+        },
+        "vs_segformer": {
+          "comparison": "pipeline seed 1 versus SegFormer-B2 seed 1",
+          "n": 563,
+          "pipeline_only_correct": 46,
+          "other_only_correct": 43,
+          "both_correct": 417,
+          "both_wrong": 57,
+          "statistic_continuity_corrected": 0.0449438202247191,
+          "p_value": 0.832107365106955
+        }
+      },
+      "2": {
+        "vs_phase_a": {
+          "comparison": "pipeline seed 2 versus Phase A",
+          "n": 563,
+          "pipeline_only_correct": 133,
+          "other_only_correct": 36,
+          "both_correct": 338,
+          "both_wrong": 56,
+          "statistic_continuity_corrected": 54.532544378698226,
+          "p_value": 1.5289471360600602e-13
+        },
+        "vs_segformer": {
+          "comparison": "pipeline seed 2 versus SegFormer-B2 seed 2",
+          "n": 563,
+          "pipeline_only_correct": 64,
+          "other_only_correct": 40,
+          "both_correct": 407,
+          "both_wrong": 52,
+          "statistic_continuity_corrected": 5.086538461538462,
+          "p_value": 0.02411227456300536
+        }
+      }
+    },
+    "per_class_f1": {
+      "alligator": {
+        "phase_a": 76.32183908045977,
+        "segformer": {
+          "mean": 86.24136621065979,
+          "std": 1.296648183666517,
+          "values": [
+            87.63557483731019,
+            86.01694915254238,
+            85.07157464212679
+          ]
+        },
+        "yolo": {
+          "mean": 86.05104663283755,
+          "std": 0.2613410897627696,
+          "values": [
+            85.84070796460178,
+            85.96881959910914,
+            86.34361233480176
+          ]
+        }
+      },
+      "longitudinal": {
+        "phase_a": 69.8744769874477,
+        "segformer": {
+          "mean": 81.26400462576346,
+          "std": 1.7164074366378612,
+          "values": [
+            82.37704918032787,
+            82.12765957446808,
+            79.28730512249443
+          ]
+        },
+        "yolo": {
+          "mean": 83.24550773321367,
+          "std": 1.0995811855965558,
+          "values": [
+            83.56997971602435,
+            82.02020202020202,
+            84.14634146341463
+          ]
+        }
+      },
+      "transverse": {
+        "phase_a": 38.497652582159624,
+        "segformer": {
+          "mean": 65.53524235598273,
+          "std": 3.7505529958336337,
+          "values": [
+            62.14689265536724,
+            69.56521739130434,
+            64.8936170212766
+          ]
+        },
+        "yolo": {
+          "mean": 73.30005374204269,
+          "std": 2.435115641722859,
+          "values": [
+            70.71823204419888,
+            73.62637362637363,
+            75.55555555555556
+          ]
+        }
+      }
+    },
+    "rdd_per_country_macro_f1": {
+      "china_drone": {
+        "n": 32,
+        "phase_a": 32.996632996633,
+        "segformer": {
+          "mean": 57.315775953768785,
+          "std": 9.835562418353094,
+          "values": [
+            67.62065095398428,
+            56.29800307219662,
+            48.02867383512545
+          ]
+        },
+        "yolo": {
+          "mean": 66.89972985857302,
+          "std": 15.660230857320991,
+          "values": [
+            77.30158730158729,
+            48.888888888888886,
+            74.50871338524287
+          ]
+        }
+      },
+      "china_motorbike": {
+        "n": 29,
+        "phase_a": 79.68253968253968,
+        "segformer": {
+          "mean": 80.69665270724182,
+          "std": 1.554322392392332,
+          "values": [
+            80.44243338360985,
+            79.28511117365606,
+            82.3624135644596
+          ]
+        },
+        "yolo": {
+          "mean": 81.99999999999999,
+          "std": 3.354877194633477,
+          "values": [
+            81.7843137254902,
+            78.75816993464052,
+            85.45751633986927
+          ]
+        }
+      },
+      "czech": {
+        "n": 11,
+        "phase_a": 60.0,
+        "segformer": {
+          "mean": 22.993827160493826,
+          "std": 2.632518844017279,
+          "values": [
+            25.925925925925924,
+            20.833333333333336,
+            22.22222222222222
+          ]
+        },
+        "yolo": {
+          "mean": 64.60317460317461,
+          "std": 25.199131348332354,
+          "values": [
+            37.142857142857146,
+            86.66666666666667,
+            70.0
+          ]
+        }
+      },
+      "india": {
+        "n": 36,
+        "phase_a": 47.32868757259001,
+        "segformer": {
+          "mean": 49.86265279196644,
+          "std": 2.4538246090640197,
+          "values": [
+            49.78354978354978,
+            47.449336128581415,
+            52.35507246376812
+          ]
+        },
+        "yolo": {
+          "mean": 53.10164299637984,
+          "std": 8.582820086382396,
+          "values": [
+            49.333333333333336,
+            62.92397660818714,
+            47.04761904761905
+          ]
+        }
+      },
+      "japan": {
+        "n": 100,
+        "phase_a": 38.02579365079365,
+        "segformer": {
+          "mean": 68.20920795323515,
+          "std": 3.6875952655074467,
+          "values": [
+            65.55918663761801,
+            72.42063492063492,
+            66.64780230145256
+          ]
+        },
+        "yolo": {
+          "mean": 72.82778013920898,
+          "std": 1.899244500206343,
+          "values": [
+            71.04748982360923,
+            74.82700350241204,
+            72.60884709160571
+          ]
+        }
+      },
+      "norway": {
+        "n": 35,
+        "phase_a": 25.6547619047619,
+        "segformer": {
+          "mean": 34.516427653682555,
+          "std": 2.6537425759614024,
+          "values": [
+            31.48148148148148,
+            36.400201106083465,
+            35.66760037348273
+          ]
+        },
+        "yolo": {
+          "mean": 45.43738556541791,
+          "std": 14.593773067654286,
+          "values": [
+            29.027576197387518,
+            50.323129251700685,
+            56.96145124716553
+          ]
+        }
+      },
+      "united_states": {
+        "n": 54,
+        "phase_a": 31.968810916179336,
+        "segformer": {
+          "mean": 59.562916539180726,
+          "std": 5.401902615548449,
+          "values": [
+            65.60846560846561,
+            55.21008403361344,
+            57.87019997546313
+          ]
+        },
+        "yolo": {
+          "mean": 50.76324131830592,
+          "std": 7.585010048903627,
+          "values": [
+            45.84658890067161,
+            46.944444444444436,
+            59.49869060980172
+          ]
+        }
+      }
+    },
+    "starting_weights": {
+      "Phase A": "ImageNet ResNet-50",
+      "SegFormer-B2": "ImageNet MiT-B2",
+      "YOLO pipeline": "COCO yolo11s.pt"
+    }
+  },
+  "detection_added": {
+    "dataset": "RDD test",
+    "n": 297,
+    "seeds": [
+      42,
+      1,
+      2
+    ],
+    "f1_confidence": "each seed's validation-chosen confidence",
+    "ranking_note": "AP50 and mAP at 0.5:0.95 are ranking scores and do not use the F1 confidence",
+    "map50_95": {
+      "yolo": {
+        "mean": 17.461196974534037,
+        "std": 0.4157737350111023,
+        "values": [
+          17.927611950144225,
+          17.32653187161988,
+          17.129447101838007
+        ]
+      },
+      "retina": {
+        "mean": 14.389834983865898,
+        "std": 0.3133478612868856,
+        "values": [
+          14.115531785373927,
+          14.7313274714477,
+          14.322645694776066
+        ]
+      }
+    },
+    "per_class": {
+      "alligator": {
+        "yolo": {
+          "f1": {
+            "mean": 49.77858027448432,
+            "std": 0.9329213392324265,
+            "values": [
+              48.93617021276596,
+              49.618320610687014,
+              50.78125
+            ]
+          },
+          "ap50": {
+            "mean": 45.195412832577524,
+            "std": 1.480179002946683,
+            "values": [
+              46.896201883239655,
+              44.491364932165176,
+              44.19867168232775
+            ]
+          }
+        },
+        "retina": {
+          "f1": {
+            "mean": 48.35152545364564,
+            "std": 0.2882379816652714,
+            "values": [
+              48.582995951417004,
+              48.44290657439446,
+              48.02867383512545
+            ]
+          },
+          "ap50": {
+            "mean": 44.98339794477431,
+            "std": 0.7719428778512202,
+            "values": [
+              45.54706412674719,
+              45.29956663734735,
+              44.1035630702284
+            ]
+          }
+        }
+      },
+      "longitudinal": {
+        "yolo": {
+          "f1": {
+            "mean": 44.565279080542325,
+            "std": 1.4729229464455205,
+            "values": [
+              45.97701149425287,
+              43.0379746835443,
+              44.68085106382979
+            ]
+          },
+          "ap50": {
+            "mean": 39.500667070998304,
+            "std": 0.6185168678035464,
+            "values": [
+              39.64699612628883,
+              38.82210682860041,
+              40.03289825810567
+            ]
+          }
+        },
+        "retina": {
+          "f1": {
+            "mean": 42.60618465867112,
+            "std": 1.4477984916554305,
+            "values": [
+              43.83561643835616,
+              41.010401188707284,
+              42.972536348949916
+            ]
+          },
+          "ap50": {
+            "mean": 33.62616198988866,
+            "std": 1.1330062282120306,
+            "values": [
+              34.834709903482505,
+              32.58799626251038,
+              33.455779803673096
+            ]
+          }
+        }
+      },
+      "transverse": {
+        "yolo": {
+          "f1": {
+            "mean": 46.06945039551878,
+            "std": 1.8494659812407082,
+            "values": [
+              46.06060606060606,
+              47.92332268370607,
+              44.224422442244226
+            ]
+          },
+          "ap50": {
+            "mean": 38.23761102332109,
+            "std": 2.265137155516948,
+            "values": [
+              40.82592300201729,
+              36.6173765786793,
+              37.26953348926667
+            ]
+          }
+        },
+        "retina": {
+          "f1": {
+            "mean": 36.003154895388185,
+            "std": 2.1345592605454033,
+            "values": [
+              33.56643356643357,
+              36.90036900369004,
+              37.54266211604096
+            ]
+          },
+          "ap50": {
+            "mean": 24.545908167075766,
+            "std": 2.270371451839063,
+            "values": [
+              22.424507399420058,
+              26.94052407168001,
+              24.272693030127236
+            ]
+          }
+        }
+      }
+    },
+    "per_country": {
+      "china_drone": {
+        "n": 32,
+        "yolo_f1": {
+          "mean": 60.14500538274123,
+          "std": 2.3796940345410222,
+          "values": [
+            62.39999999999999,
+            60.377358490566046,
+            57.65765765765766
+          ]
+        },
+        "yolo_map50": {
+          "mean": 53.88943408316461,
+          "std": 4.736934896980971,
+          "values": [
+            59.14741836235521,
+            52.565720920675155,
+            49.95516296646346
+          ]
+        },
+        "retina_f1": {
+          "mean": 51.849719406202475,
+          "std": 1.1975541559508802,
+          "values": [
+            52.336448598130836,
+            50.485436893203875,
+            52.727272727272734
+          ]
+        },
+        "retina_map50": {
+          "mean": 43.16503297752282,
+          "std": 2.4140560286141555,
+          "values": [
+            45.660254540926665,
+            40.84128627437245,
+            42.99355811726934
+          ]
+        }
+      },
+      "china_motorbike": {
+        "n": 29,
+        "yolo_f1": {
+          "mean": 50.68131868131868,
+          "std": 1.169686031429574,
+          "values": [
+            51.28205128205128,
+            51.42857142857144,
+            49.33333333333333
+          ]
+        },
+        "yolo_map50": {
+          "mean": 49.550532414169226,
+          "std": 2.4613074964089057,
+          "values": [
+            47.97464884134299,
+            48.29018764456754,
+            52.38676075659715
+          ]
+        },
+        "retina_f1": {
+          "mean": 47.333715580629814,
+          "std": 1.1564049215866474,
+          "values": [
+            47.682119205298015,
+            46.043165467625904,
+            48.275862068965516
+          ]
+        },
+        "retina_map50": {
+          "mean": 44.06565865212983,
+          "std": 2.674413017873757,
+          "values": [
+            40.9786322397514,
+            45.68118530936179,
+            45.5371584072763
+          ]
+        }
+      },
+      "czech": {
+        "n": 11,
+        "yolo_f1": {
+          "mean": 53.61528822055138,
+          "std": 8.435983284183164,
+          "values": [
+            52.63157894736842,
+            62.5,
+            45.714285714285715
+          ]
+        },
+        "yolo_map50": {
+          "mean": 42.66988329751198,
+          "std": 5.8033016826795984,
+          "values": [
+            40.994545682045676,
+            49.12655943090726,
+            37.88854477958301
+          ]
+        },
+        "retina_f1": {
+          "mean": 45.39682539682539,
+          "std": 2.1994295969128603,
+          "values": [
+            42.857142857142854,
+            46.666666666666664,
+            46.666666666666664
+          ]
+        },
+        "retina_map50": {
+          "mean": 40.887049099099784,
+          "std": 2.924809401740921,
+          "values": [
+            44.02609086819613,
+            40.39656603382093,
+            38.238490395282305
+          ]
+        }
+      },
+      "india": {
+        "n": 36,
+        "yolo_f1": {
+          "mean": 39.65716123068266,
+          "std": 3.1544402231447437,
+          "values": [
+            43.298969072164944,
+            37.89473684210526,
+            37.777777777777786
+          ]
+        },
+        "yolo_map50": {
+          "mean": 22.467955579251324,
+          "std": 2.5163258299784106,
+          "values": [
+            25.373287956260683,
+            20.98095985619686,
+            21.049618925296432
+          ]
+        },
+        "retina_f1": {
+          "mean": 35.654353274490575,
+          "std": 1.9560712950159351,
+          "values": [
+            34.78260869565217,
+            34.285714285714285,
+            37.89473684210526
+          ]
+        },
+        "retina_map50": {
+          "mean": 20.224530870074464,
+          "std": 0.9671404032520103,
+          "values": [
+            19.180682988589037,
+            20.402729979242192,
+            21.09017964239216
+          ]
+        }
+      },
+      "japan": {
+        "n": 100,
+        "yolo_f1": {
+          "mean": 46.29945464669464,
+          "std": 0.5947860445936352,
+          "values": [
+            45.6575682382134,
+            46.408839779005525,
+            46.831955922865006
+          ]
+        },
+        "yolo_map50": {
+          "mean": 43.14172054004831,
+          "std": 1.1446244677552908,
+          "values": [
+            44.182027235210505,
+            41.91553131718564,
+            43.32760306774878
+          ]
+        },
+        "retina_f1": {
+          "mean": 44.299185840479055,
+          "std": 0.6876473327799345,
+          "values": [
+            45.07042253521127,
+            43.75,
+            44.0771349862259
+          ]
+        },
+        "retina_map50": {
+          "mean": 37.45391522200524,
+          "std": 0.47987416323745224,
+          "values": [
+            37.97629383434171,
+            37.032664516452535,
+            37.3527873152215
+          ]
+        }
+      },
+      "norway": {
+        "n": 35,
+        "yolo_f1": {
+          "mean": 27.100604494463138,
+          "std": 2.960989249817426,
+          "values": [
+            28.925619834710748,
+            23.684210526315788,
+            28.691983122362867
+          ]
+        },
+        "yolo_map50": {
+          "mean": 15.885158345868925,
+          "std": 0.41106863915693864,
+          "values": [
+            15.709752410360904,
+            15.590890117798232,
+            16.35483250944764
+          ]
+        },
+        "retina_f1": {
+          "mean": 20.146119747114835,
+          "std": 0.3652922266492042,
+          "values": [
+            20.091324200913245,
+            20.535714285714285,
+            19.81132075471698
+          ]
+        },
+        "retina_map50": {
+          "mean": 9.177487651967995,
+          "std": 2.92855374661742,
+          "values": [
+            12.55410829998178,
+            7.330269189773776,
+            7.6480854661484345
+          ]
+        }
+      },
+      "united_states": {
+        "n": 54,
+        "yolo_f1": {
+          "mean": 56.25365431232558,
+          "std": 1.0737785116195646,
+          "values": [
+            55.06072874493927,
+            56.55737704918033,
+            57.14285714285715
+          ]
+        },
+        "yolo_map50": {
+          "mean": 37.087291639715524,
+          "std": 0.9764082266410721,
+          "values": [
+            38.21083727528088,
+            36.606801837710414,
+            36.444235806155284
+          ]
+        },
+        "retina_f1": {
+          "mean": 54.56832268172442,
+          "std": 0.6924131796790302,
+          "values": [
+            53.781512605042025,
+            54.83870967741935,
+            55.08474576271186
+          ]
+        },
+        "retina_map50": {
+          "mean": 35.241720062531044,
+          "std": 0.6900414300046785,
+          "values": [
+            35.69974941208654,
+            35.577341563827964,
+            34.44806921167862
+          ]
+        }
+      }
+    },
+    "starting_weights": {
+      "YOLO11-s": "COCO yolo11s.pt",
+      "RetinaNet COCO flip": "COCO detector, new class head"
+    }
+  }
+}

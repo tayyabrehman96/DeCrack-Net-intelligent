@@ -1,0 +1,40 @@
+{
+  "segformer_minus_phase_a_macro_f1": {
+    "label": "both ImageNet",
+    "comparison": "SegFormer-B2 minus Phase A",
+    "metric": "test macro F1, new largest-area label",
+    "split": "split_manifests_grouped_v3",
+    "split_seed": 776,
+    "n_images": 563,
+    "n_groups": 351,
+    "seeds": {
+      "SegFormer-B2": [
+        42,
+        1,
+        2
+      ],
+      "Phase A": 42
+    },
+    "pairing": "one group draw applied to seeds 42, 1, and 2; the draw statistic is the mean of the three SegFormer macro F1 values minus the Phase A macro F1",
+    "draws": 1000,
+    "bootstrap_seed": 42,
+    "difference": 16.115548180779612,
+    "interval_low": 8.596309970126875,
+    "interval_high": 23.263435228492693,
+    "starting_weights": {
+      "Phase A": "ImageNet ResNet-50",
+      "SegFormer-B2": "ImageNet MiT-B2"
+    },
+    "source": [
+      "step3_grouped_baselines/phase_a_lr0003_warmup5_seed42/results/predictions.csv",
+      "step3_grouped_baselines/segformer_b2_seed42/results/predictions.csv",
+      "step3_grouped_baselines/segformer_b2_seed1/results/predictions.csv",
+      "step3_grouped_baselines/segformer_b2_seed2/results/predictions.csv"
+    ]
+  },
+  "already_saved": {
+    "yolo_minus_segformer": "step5b/type_pipeline.json bootstrap.segformer",
+    "yolo_minus_phase_a": "step5b/type_pipeline.json bootstrap.phase_a",
+    "mcnemar": "step5b/type_pipeline.json per_seed mcnemar_vs_phase_a and mcnemar_vs_segformer"
+  }
+}

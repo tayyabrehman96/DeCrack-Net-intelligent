@@ -1,0 +1,152 @@
+{
+  "seed": 776,
+  "rule": "group count within max(1 group, 2% of that cell's groups) of 70/15/15, at least 3 groups in val and at least 3 in test; then smallest maximum image-share deviation",
+  "max_group_gap": 6.900000000000034,
+  "max_image_deviation": 0.06931106471816284,
+  "n_groups": 2364,
+  "largest_group": 74,
+  "moved_groups": 10,
+  "seeds_searched": 1000,
+  "seeds_passing_groups": 4,
+  "seeds_passing_both": 4,
+  "table": [
+    {
+      "dataset": "rcd_iium",
+      "class": "alligator",
+      "groups": 208,
+      "g_train": 144,
+      "g_val": 29,
+      "g_test": 35,
+      "group_gap": 3.8000000000000007,
+      "group_allowance": 4.16,
+      "group_gaps": [
+        1.5999999999999943,
+        2.1999999999999993,
+        3.8000000000000007
+      ],
+      "n": 958,
+      "train": 737,
+      "val": 82,
+      "test": 139,
+      "train_share": 0.7693110647181628,
+      "val_share": 0.08559498956158663,
+      "test_share": 0.14509394572025053,
+      "max_dev": 0.06931106471816284
+    },
+    {
+      "dataset": "rcd_iium",
+      "class": "longitudinal",
+      "groups": 169,
+      "g_train": 119,
+      "g_val": 27,
+      "g_test": 23,
+      "group_gap": 2.349999999999998,
+      "group_allowance": 3.38,
+      "group_gaps": [
+        0.7000000000000028,
+        1.6500000000000021,
+        2.349999999999998
+      ],
+      "n": 750,
+      "train": 550,
+      "val": 103,
+      "test": 97,
+      "train_share": 0.7333333333333333,
+      "val_share": 0.13733333333333334,
+      "test_share": 0.12933333333333333,
+      "max_dev": 0.033333333333333326
+    },
+    {
+      "dataset": "rcd_iium",
+      "class": "transverse",
+      "groups": 23,
+      "g_train": 17,
+      "g_val": 3,
+      "g_test": 3,
+      "group_gap": 0.9000000000000021,
+      "group_allowance": 1.0,
+      "group_gaps": [
+        0.9000000000000021,
+        0.44999999999999973,
+        0.44999999999999973
+      ],
+      "n": 163,
+      "train": 109,
+      "val": 24,
+      "test": 30,
+      "train_share": 0.6687116564417178,
+      "val_share": 0.147239263803681,
+      "test_share": 0.18404907975460122,
+      "max_dev": 0.034049079754601225
+    },
+    {
+      "dataset": "rdd_2022",
+      "class": "alligator",
+      "groups": 683,
+      "g_train": 485,
+      "g_val": 102,
+      "g_test": 96,
+      "group_gap": 6.900000000000034,
+      "group_allowance": 13.66,
+      "group_gaps": [
+        6.900000000000034,
+        0.45000000000000284,
+        6.450000000000003
+      ],
+      "n": 686,
+      "train": 487,
+      "val": 103,
+      "test": 96,
+      "train_share": 0.7099125364431487,
+      "val_share": 0.15014577259475217,
+      "test_share": 0.13994169096209913,
+      "max_dev": 0.010058309037900864
+    },
+    {
+      "dataset": "rdd_2022",
+      "class": "longitudinal",
+      "groups": 912,
+      "g_train": 637,
+      "g_val": 133,
+      "g_test": 142,
+      "group_gap": 5.200000000000017,
+      "group_allowance": 18.240000000000002,
+      "group_gaps": [
+        1.3999999999999773,
+        3.799999999999983,
+        5.200000000000017
+      ],
+      "n": 914,
+      "train": 639,
+      "val": 133,
+      "test": 142,
+      "train_share": 0.6991247264770241,
+      "val_share": 0.14551422319474835,
+      "test_share": 0.15536105032822758,
+      "max_dev": 0.00536105032822759
+    },
+    {
+      "dataset": "rdd_2022",
+      "class": "transverse",
+      "groups": 399,
+      "g_train": 281,
+      "g_val": 59,
+      "g_test": 59,
+      "group_gap": 1.7000000000000455,
+      "group_allowance": 7.98,
+      "group_gaps": [
+        1.7000000000000455,
+        0.8499999999999943,
+        0.8499999999999943
+      ],
+      "n": 400,
+      "train": 282,
+      "val": 59,
+      "test": 59,
+      "train_share": 0.705,
+      "val_share": 0.1475,
+      "test_share": 0.1475,
+      "max_dev": 0.0050000000000000044
+    }
+  ]
+}

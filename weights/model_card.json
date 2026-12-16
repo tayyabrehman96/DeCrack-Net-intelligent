@@ -1,0 +1,26 @@
+{
+  "name": "TRACE-Pave v2 (journal, Dec 2026)",
+  "crack_type_and_boxes": "YOLO11-s, seed 42",
+  "crack_mask": "SegFormer-B2 trained for masks only, seed 42",
+  "mask_threshold": 0.44999999999999996,
+  "mask_threshold_source": "Journal/experiments/results/step11/segformer_b2_maskonly/seed42/results/test_report.json seg_threshold",
+  "crack_type_rule": "class of the highest-confidence YOLO box, predicted at confidence 0.001",
+  "yolo_confidence": 0.001,
+  "display_box_confidence": 0.25,
+  "input_size_segformer": 512,
+  "input_size_yolo": 640,
+  "classes": ["alligator", "longitudinal", "transverse"],
+  "clean_split": {
+    "split": "v3 grouped, seed 776",
+    "crack_type_f1": 80.9,
+    "dice_per_image": 78.5,
+    "map50": 41.0,
+    "source": "Journal/experiments/results/final/final_numbers.json and the frozen clean-split tables"
+  },
+  "scale_note": "Crack width uses a fixed 1.5 mm/pixel scale (not calibrated); severity and treatment are illustrative.",
+  "checkpoints": {
+    "yolo": "yolo11s_rcd_rdd_seed42.pt",
+    "segformer": "segformer_b2_maskonly_seed42.pt",
+    "backbone_config": "mit_b2_config.json"
+  }
+}

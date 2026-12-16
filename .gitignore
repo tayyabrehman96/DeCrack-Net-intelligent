@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+code/data/
+code/results/
+code/models/
+desktop/results/
+*.log
+.DS_Store
