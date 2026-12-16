@@ -1,17 +1,103 @@
+<p align="center">
+  <a href="#about">About</a> ·
+  <a href="#start">Start</a> ·
+  <a href="#view">View</a> ·
+  <a href="#review">Review</a> ·
+  <a href="#machine">Machine</a>
+</p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
+  <img alt="Ultralytics" src="https://img.shields.io/badge/Ultralytics-8.4.220-111F68?style=for-the-badge">
+  <img alt="Transformers" src="https://img.shields.io/badge/Transformers-5.23.0-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black">
+  <img alt="Gradio" src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
+</p>
+
+<p align="center">
+  <img alt="Operating system" src="https://img.shields.io/badge/OS-Ubuntu%2026.04.1%20LTS-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
+  <img alt="CPU" src="https://img.shields.io/badge/CPU-Xeon%20W--2275-0071C5?style=for-the-badge&logo=intel&logoColor=white">
+  <img alt="RAM" src="https://img.shields.io/badge/RAM-123%20GiB-1F6FEB?style=for-the-badge">
+  <img alt="GPU" src="https://img.shields.io/badge/GPU-2×%20Quadro%20RTX%204000-76B900?style=for-the-badge&logo=nvidia&logoColor=white">
+</p>
+
 # TRACE-Pave v2
 
-RoadPav is the desktop application. TRACE-Pave v2 is the journal engine: **YOLO11-s** reads the crack type and the boxes, and **SegFormer-B2 trained for masks only** reads the crack pixels. The repair line (width, PCI, maintenance) is a fixed rule on top of those outputs. It is not a third network.
+RoadPav is the desktop application. TRACE-Pave v2 is the journal engine: **YOLO11-s** reads the crack type and the boxes, and **SegFormer-B2 trained for masks only** reads the crack pixels. Width, PCI, and the maintenance line are a fixed rule on those outputs.
 
-This repository holds the training code, the grouped split, the frozen result tables, the two seed-42 weights, and the desktop application. The manuscript is not here. The earlier workshop system is a separate repository and uses a different pair of models.
+This repository holds the training code, the grouped split, the frozen result tables, the two seed-42 weights, and the desktop application. The comparison target is Ashraf et al., *Construction Materials* 2024, 4, 659–680.
 
-Developed at the Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila. The comparison target is Ashraf et al., *Construction Materials* 2024, 4, 659–680.
-
-## Authors
+## About
 
 | | |
 |---|---|
 | **Tayyab Rehman** | Ph.D. researcher and corresponding author. Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila, Via Vetoio, 67100 L'Aquila, Italy. [tayyab.rheman@graduate.univaq.it](mailto:tayyab.rheman@graduate.univaq.it) |
 | **Giovanni De Gasperis** | Professor and advisor. Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila, Via Vetoio, 67100 L'Aquila, Italy. [giovanni.degasperis@univaq.it](mailto:giovanni.degasperis@univaq.it) |
+
+The work was done at DISIM, Università degli Studi dell'Aquila. The manuscript is not in this repository. The earlier workshop system is a separate repository and uses a different pair of models.
+
+## Start
+
+Python 3.10 or newer. After cloning, pull the weights, install, and open the console.
+
+```bat
+git lfs install
+git lfs pull
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+cd desktop
+python roadpav_desktop.py
+```
+
+The page is `http://127.0.0.1:7860`. On Linux or macOS, activate with `source .venv/bin/activate`. `git lfs pull` is required: without it the `.pt` files are pointer text.
+
+Score one photograph from `desktop/` without opening the window:
+
+```python
+from PIL import Image
+from journal_engine import JournalEngine
+
+engine = JournalEngine()
+report = engine.predict(Image.open("road.jpg").convert("RGB"))
+print(report["classification"]["class"], report["classification"]["confidence_pct"])
+print(report["maintenance"]["maintenance_action"])
+```
+
+Training commands are under [Restart the study](#restart-the-study).
+
+## View
+
+RoadPav, journal edition, December 2026. The photograph is a field image. YOLO11-s supplies the crack type from the highest box. SegFormer-B2 supplies the red mask. PCI, severity, and the maintenance line use a fixed 1.5 mm per pixel. That scale is not a field calibration, and the treatment line is illustrative.
+
+![RoadPav survey console. A longitudinal crack is marked in red on the distress map. PCI reads 41.4, coverage 2.42 percent, severity L5, maintenance full-depth reclamation.](docs/figures/roadpav_dashboard.png)
+
+## Review
+
+Clean grouped split, seed 776. Ours is YOLO11-s for type and boxes, and SegFormer-B2 mask-only for pixels. The full tables, intervals, and source files are in [Results](#results).
+
+| Check | Ours | Base method rebuilt |
+|---|---:|---:|
+| Crack-type F1, n=563 | **80.9 ± 1.0** | 61.6 |
+| Dice, pooled (per image) | **87.1 (78.5)** | 73.8 (64.2) |
+| Detection mAP@0.5, n=297 | **41.0 ± 1.3** | 34.4 |
+| Time, one image, idle GPU | 51.6 ms | 18.5 ms |
+| Parameters | **36.8 M** | 58.7 M |
+
+## Machine
+
+GitHub’s language bar counts file types in the repository. It shows Python because the code is Python. The training stack and the machine are these.
+
+| | |
+|---|---|
+| Language | Python 3.10+ |
+| Frameworks | PyTorch, torchvision, Ultralytics 8.4.220, Hugging Face Transformers 5.23.0, Gradio, OpenCV, Pillow, NumPy |
+| Operating system | Ubuntu 26.04.1 LTS |
+| CPU | Intel Xeon W-2275 @ 3.30 GHz, 28 logical processors |
+| Memory | 123 GiB |
+| GPU | Two NVIDIA Quadro RTX 4000, 8 GB each, one job on each card |
+| Desktop station | CPU or CUDA. The screenshot above was taken on CPU. |
 
 ## On this page
 
@@ -24,7 +110,6 @@ Developed at the Department of Information Engineering, Computer Science and Mat
 7. [Run the desktop](#run-the-desktop)
 8. [Restart the study](#restart-the-study)
 9. [Repository map](#repository-map)
-10. [Survey console](#survey-console)
 
 ## Three views
 
@@ -438,10 +523,4 @@ Command-level notes for the same steps are also in [docs/REPRODUCE.md](docs/REPR
 | `DATASETS.md` | Download links and class maps |
 | `docs/RUN_DESKTOP.md` | Install and survey rules |
 | `docs/REPRODUCE.md` | Retrain commands and wall-clock times |
-| `docs/figures/roadpav_dashboard.png` | Survey console shown below |
-
-## Survey console
-
-RoadPav, journal edition, December 2026. The photograph is a field image. YOLO11-s supplies the crack type from the highest box. SegFormer-B2 supplies the red mask. PCI, severity, and the maintenance line come from the mask and the fixed 1.5 mm per pixel scale. That scale is not a field calibration, and the treatment line is illustrative.
-
-![RoadPav survey console. A longitudinal crack is marked in red on the distress map. PCI reads 41.4, coverage 2.42 percent, severity L5, maintenance full-depth reclamation.](docs/figures/roadpav_dashboard.png)
+| `docs/figures/roadpav_dashboard.png` | Survey console in [View](#view) |
