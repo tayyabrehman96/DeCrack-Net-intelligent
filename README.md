@@ -4,7 +4,27 @@ RoadPav is the desktop application. TRACE-Pave v2 is the journal engine: **YOLO1
 
 This repository holds the training code, the grouped split, the frozen result tables, the two seed-42 weights, and the desktop application. The manuscript is not here. The earlier workshop system is a separate repository and uses a different pair of models.
 
-Developed at DISIM, Università degli Studi dell'Aquila. The comparison target is Ashraf et al., *Construction Materials* 2024, 4, 659–680.
+Developed at the Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila. The comparison target is Ashraf et al., *Construction Materials* 2024, 4, 659–680.
+
+## Authors
+
+| | |
+|---|---|
+| **Tayyab Rehman** | PhD student and corresponding author. Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila, Via Vetoio, 67100 L'Aquila, Italy. [tayyab.rheman@graduate.univaq.it](mailto:tayyab.rheman@graduate.univaq.it) |
+| **Giovanni De Gasperis** | Faculty. Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila, Via Vetoio, 67100 L'Aquila, Italy. [giovanni.degasperis@univaq.it](mailto:giovanni.degasperis@univaq.it) |
+
+## On this page
+
+1. [Three views](#three-views) — data, training, and one survey
+2. [Stack](#stack) — libraries and the versions used on the training machine
+3. [Code you can run](#code-you-can-run)
+4. [Datasets](#datasets) — counts and both splits
+5. [Models](#models) — YOLO11-s, SegFormer-B2, Phase A, RetinaNet
+6. [Results](#results) — fair split, protocol, CRACK500
+7. [Run the desktop](#run-the-desktop)
+8. [Restart the study](#restart-the-study)
+9. [Repository map](#repository-map)
+10. [Survey console](#survey-console)
 
 ## Three views
 
@@ -418,3 +438,10 @@ Command-level notes for the same steps are also in [docs/REPRODUCE.md](docs/REPR
 | `DATASETS.md` | Download links and class maps |
 | `docs/RUN_DESKTOP.md` | Install and survey rules |
 | `docs/REPRODUCE.md` | Retrain commands and wall-clock times |
+| `docs/figures/roadpav_dashboard.png` | Survey console shown below |
+
+## Survey console
+
+RoadPav, journal edition, December 2026. The photograph is a field image. YOLO11-s supplies the crack type from the highest box. SegFormer-B2 supplies the red mask. PCI, severity, and the maintenance line come from the mask and the fixed 1.5 mm per pixel scale. That scale is not a field calibration, and the treatment line is illustrative.
+
+![RoadPav survey console. A longitudinal crack is marked in red on the distress map. PCI reads 41.4, coverage 2.42 percent, severity L5, maintenance full-depth reclamation.](docs/figures/roadpav_dashboard.png)
