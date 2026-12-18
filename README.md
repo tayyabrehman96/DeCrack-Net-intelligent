@@ -30,6 +30,7 @@ This repository holds the training code, the grouped split, the frozen result ta
 
 ## About
 
+This work has been carried out at [Department of Information Engineering and Computer Science and Mathematics](https://www.disim.univaq.it) , [Università degli Studi dell'Aquila](https://www.univaq.it) , L'Aquila, Italy.
 | | |
 |---|---|
 | **Tayyab Rehman** | Ph.D. researcher and corresponding author. Department of Information Engineering, Computer Science and Mathematics (DISIM), Università degli Studi dell'Aquila, Via Vetoio, 67100 L'Aquila, Italy. [tayyab.rheman@graduate.univaq.it](mailto:tayyab.rheman@graduate.univaq.it) |
